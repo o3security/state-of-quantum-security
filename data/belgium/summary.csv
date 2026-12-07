@@ -1,0 +1,29 @@
+metric,value,description
+edition,Belgium,Edition name.
+page_url,https://o3.security/quantum-exposure-index/belgium,Live page these files match.
+shodan_date,2026-12-07,Date of the Shodan scan data.
+scan_period,December 2026,When our own scans ran.
+tls_services,311855,TLS services of every kind Shodan places in the country or region.
+https_servers,216569,HTTPS servers Shodan places in the country or region.
+world_rank_by_https_servers,31,Rank by number of HTTPS servers among the 236 countries in Shodan's index.
+world_as_of,2026-12-05,Date of the world comparison figures.
+world_ssh_post_quantum_pct,65.2,"SSH servers offering post-quantum key exchange, worldwide."
+world_ssh_mlkem_pct,17.5,"SSH servers offering ML-KEM, worldwide."
+tls10,41103,TLS services still accepting TLS 1.0.
+tls10_pct,13.2,Share of TLS services still accepting TLS 1.0.
+world_tls10_pct,12.2,"Share of TLS services accepting TLS 1.0, worldwide."
+organisation_domains_tested,215,"Government, bank and education organisation domains we tested (one main website each)."
+organisation_domains_responded,197,"Of those, how many responded."
+sector_hostnames_tested,42759,"Government, bank and education hostnames we tested."
+hosts_retested,13910,Hosts that refused or timed out and were re-tested slowly through public resolvers.
+providers_min_servers,1000,"Smallest provider charted, in HTTPS servers."
+providers_charted_servers,172439,HTTPS servers on the providers charted.
+providers_charted_pct,79.6,Their share of all HTTPS servers.
+global_providers_post_quantum_pct,78.8,"Post-quantum share on the global providers charted, together."
+domestic_providers_post_quantum_pct,8.6,"Post-quantum share on the domestic telecom and hosting networks charted, together."
+largest_provider,Google,Provider hosting the most HTTPS servers.
+largest_provider_share_pct,44.8,Its share of the HTTPS servers.
+post_quantum_pct_without_largest_provider,22.6,Post-quantum share of the remaining HTTPS servers.
+ike_modp1024,9,"Classical IKEv2 gateways that chose MODP-1024, a 1024-bit Diffie-Hellman group weak even against classical computers."
+financial_websites_tested,60,Financial-services and telecom websites tested.
+financial_websites_responded,59,"Of those, how many responded."

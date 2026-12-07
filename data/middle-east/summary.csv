@@ -1,0 +1,22 @@
+metric,value,description
+edition,the Middle East,Edition name.
+page_url,https://o3.security/quantum-exposure-index/middle-east,Live page these files match.
+shodan_date,2026-12-07,Date of the Shodan scan data.
+scan_period,7 December 2026,When our own scans ran.
+tls_services,715022,TLS services of every kind Shodan places in the country or region.
+https_servers,455738,HTTPS servers Shodan places in the country or region.
+world_as_of,2026-12-05,Date of the world comparison figures.
+world_ssh_post_quantum_pct,65.2,"SSH servers offering post-quantum key exchange, worldwide."
+world_ssh_mlkem_pct,17.5,"SSH servers offering ML-KEM, worldwide."
+tls10,105441,TLS services still accepting TLS 1.0.
+tls10_pct,14.7,Share of TLS services still accepting TLS 1.0.
+world_tls10_pct,12.2,"Share of TLS services accepting TLS 1.0, worldwide."
+sector_hostnames_tested,63958,"Government, bank and education hostnames we tested."
+sector_hostnames_responded,31240,"Of those, how many responded."
+hosts_retested,13509,Hosts that refused or timed out and were re-tested slowly through public resolvers.
+providers_min_servers,3000,"Smallest provider charted, in HTTPS servers."
+ssh_openssh_share_pct,53.7,Share of SSH servers running OpenSSH.
+ssh_openssh_post_quantum_pct,86.4,Share of OpenSSH servers offering post-quantum key exchange.
+ike_modp1024,4,"Classical IKEv2 gateways that chose MODP-1024, a 1024-bit Diffie-Hellman group weak even against classical computers."
+financial_websites_tested,570,Financial-services and telecom websites tested.
+financial_websites_responded,518,"Of those, how many responded."

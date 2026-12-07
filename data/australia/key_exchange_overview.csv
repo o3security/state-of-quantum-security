@@ -1,0 +1,10 @@
+asset_key,asset,responded,post_quantum,post_quantum_pct,basis
+crux,Websites people in Australia use,444131,356715,80.3,Our scan of the Chrome UX Report list for Australia
+https,HTTPS servers hosted in Australia,881780,278903,31.6,"Shodan, by IP without a hostname"
+cdn,"…CDN edges (CloudFront, Akamai, Cloudflare)",147863,131393,88.9,"Shodan, by server software"
+self,"…nginx, Apache and IIS servers",192190,26986,14.0,"Shodan, by server software"
+gov,Government websites (one per domain),2374,1712,72.1,Our scan
+bank,Bank websites (one per bank),70,52,74.3,Our scan
+edu,Education websites (one per domain),3881,2921,75.3,Our scan
+ssh,SSH servers,193420,131658,68.1,"Shodan, key-exchange list each server offers"
+ike,Sector hostnames with a VPN gateway (IKE) we could read,76,0,0.0,Our IKE probe

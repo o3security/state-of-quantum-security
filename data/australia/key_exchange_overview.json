@@ -1,0 +1,74 @@
+[
+ {
+  "asset_key": "crux",
+  "asset": "Websites people in Australia use",
+  "responded": 444131,
+  "post_quantum": 356715,
+  "post_quantum_pct": 80.3,
+  "basis": "Our scan of the Chrome UX Report list for Australia"
+ },
+ {
+  "asset_key": "https",
+  "asset": "HTTPS servers hosted in Australia",
+  "responded": 881780,
+  "post_quantum": 278903,
+  "post_quantum_pct": 31.6,
+  "basis": "Shodan, by IP without a hostname"
+ },
+ {
+  "asset_key": "cdn",
+  "asset": "…CDN edges (CloudFront, Akamai, Cloudflare)",
+  "responded": 147863,
+  "post_quantum": 131393,
+  "post_quantum_pct": 88.9,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "self",
+  "asset": "…nginx, Apache and IIS servers",
+  "responded": 192190,
+  "post_quantum": 26986,
+  "post_quantum_pct": 14.0,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "gov",
+  "asset": "Government websites (one per domain)",
+  "responded": 2374,
+  "post_quantum": 1712,
+  "post_quantum_pct": 72.1,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "bank",
+  "asset": "Bank websites (one per bank)",
+  "responded": 70,
+  "post_quantum": 52,
+  "post_quantum_pct": 74.3,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "edu",
+  "asset": "Education websites (one per domain)",
+  "responded": 3881,
+  "post_quantum": 2921,
+  "post_quantum_pct": 75.3,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "ssh",
+  "asset": "SSH servers",
+  "responded": 193420,
+  "post_quantum": 131658,
+  "post_quantum_pct": 68.1,
+  "basis": "Shodan, key-exchange list each server offers"
+ },
+ {
+  "asset_key": "ike",
+  "asset": "Sector hostnames with a VPN gateway (IKE) we could read",
+  "responded": 76,
+  "post_quantum": 0,
+  "post_quantum_pct": 0.0,
+  "basis": "Our IKE probe"
+ }
+]

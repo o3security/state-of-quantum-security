@@ -1,0 +1,10 @@
+asset_key,asset,responded,post_quantum,post_quantum_pct,basis
+crux,Websites people in Brazil use,936706,701381,74.9,Our scan of the Chrome UX Report list for Brazil
+https,HTTPS servers hosted in Brazil,1416172,813178,57.4,"Shodan, by IP without a hostname"
+cdn,"…CDN edges (CloudFront, Akamai, Cloudflare)",293985,274724,93.4,"Shodan, by server software"
+self,"…nginx, Apache and IIS servers",319197,99789,31.3,"Shodan, by server software"
+gov,Government websites (one per domain),7467,2639,35.3,Our scan
+bank,Bank websites (one per bank),93,70,75.3,Our scan
+edu,Education websites (one per domain),1142,622,54.5,Our scan
+ssh,SSH servers,385962,244043,63.2,"Shodan, key-exchange list each server offers"
+ike,Sector hostnames with a VPN gateway (IKE) we could read,432,0,0.0,Our IKE probe

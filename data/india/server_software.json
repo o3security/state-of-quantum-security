@@ -1,0 +1,50 @@
+[
+ {
+  "software": "Amazon CloudFront",
+  "https_servers": 301288,
+  "post_quantum_pct": 99.8,
+  "charted": "true"
+ },
+ {
+  "software": "Kubernetes API",
+  "https_servers": 12273,
+  "post_quantum_pct": 99.0,
+  "charted": "true"
+ },
+ {
+  "software": "Akamai",
+  "https_servers": 200584,
+  "post_quantum_pct": 86.0,
+  "charted": "true"
+ },
+ {
+  "software": "OpenResty",
+  "https_servers": 5029,
+  "post_quantum_pct": 36.0,
+  "charted": "true"
+ },
+ {
+  "software": "nginx",
+  "https_servers": 239939,
+  "post_quantum_pct": 28.2,
+  "charted": "true"
+ },
+ {
+  "software": "AWS load balancer",
+  "https_servers": 101785,
+  "post_quantum_pct": 16.0,
+  "charted": "true"
+ },
+ {
+  "software": "Microsoft IIS",
+  "https_servers": 22280,
+  "post_quantum_pct": 14.3,
+  "charted": "true"
+ },
+ {
+  "software": "Apache httpd",
+  "https_servers": 95864,
+  "post_quantum_pct": 12.7,
+  "charted": "true"
+ }
+]

@@ -1,0 +1,74 @@
+[
+ {
+  "asset_key": "crux",
+  "asset": "Websites people in Singapore use",
+  "responded": 164143,
+  "post_quantum": 119191,
+  "post_quantum_pct": 72.6,
+  "basis": "Our scan of the Chrome UX Report list for Singapore"
+ },
+ {
+  "asset_key": "https",
+  "asset": "HTTPS servers hosted in Singapore",
+  "responded": 1154504,
+  "post_quantum": 334947,
+  "post_quantum_pct": 29.0,
+  "basis": "Shodan, by IP without a hostname"
+ },
+ {
+  "asset_key": "cdn",
+  "asset": "…CDN edges (CloudFront, Akamai, Cloudflare)",
+  "responded": 82880,
+  "post_quantum": 77027,
+  "post_quantum_pct": 92.9,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "self",
+  "asset": "…nginx, Apache and IIS servers",
+  "responded": 395179,
+  "post_quantum": 49619,
+  "post_quantum_pct": 12.6,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "gov",
+  "asset": "Government websites (one per domain)",
+  "responded": 460,
+  "post_quantum": 410,
+  "post_quantum_pct": 89.1,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "bank",
+  "asset": "Bank websites (one per bank)",
+  "responded": 17,
+  "post_quantum": 11,
+  "post_quantum_pct": null,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "edu",
+  "asset": "Education websites (one per domain)",
+  "responded": 521,
+  "post_quantum": 338,
+  "post_quantum_pct": 64.9,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "ssh",
+  "asset": "SSH servers",
+  "responded": 616023,
+  "post_quantum": 424715,
+  "post_quantum_pct": 68.9,
+  "basis": "Shodan, key-exchange list each server offers"
+ },
+ {
+  "asset_key": "ike",
+  "asset": "Sector hostnames with a VPN gateway (IKE) we could read",
+  "responded": 10,
+  "post_quantum": 0,
+  "post_quantum_pct": null,
+  "basis": "Our IKE probe"
+ }
+]

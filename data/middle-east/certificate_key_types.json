@@ -1,0 +1,20 @@
+[
+ {
+  "scope": "HTTPS servers (Shodan)",
+  "responded": 455738,
+  "rsa_keys": 377996,
+  "ec_keys": 77742,
+  "ecdsa_pct": null,
+  "rsa2048_pct": null,
+  "rsa3072_plus_pct": null
+ },
+ {
+  "scope": "Websites people use (Chrome UX Report scan)",
+  "responded": 384238,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 58.8,
+  "rsa2048_pct": 38.2,
+  "rsa3072_plus_pct": 3.0
+ }
+]

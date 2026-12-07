@@ -1,0 +1,2 @@
+scope,chrome_ux_report_month,tested,responded,didnt_respond,timed_out,post_quantum,post_quantum_pct,classical_pct,no_tls13_pct,post_quantum_only_capable
+Belgium,October 2026,291989,281638,10351,8179,176708,62.7,29.7,7.5,63

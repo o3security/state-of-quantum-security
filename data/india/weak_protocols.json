@@ -1,0 +1,56 @@
+[
+ {
+  "group": "Broken",
+  "issue": "Accept SSLv3",
+  "services": 22997,
+  "why": "Broken by POODLE in 2014"
+ },
+ {
+  "group": "Broken",
+  "issue": "Use SHA-1 signed certificates, including self-signed",
+  "services": 28099,
+  "why": "Chosen-prefix collisions shown in 2020"
+ },
+ {
+  "group": "Broken",
+  "issue": "Use MD5 signed certificates",
+  "services": 6237,
+  "why": "Forged certificates demonstrated in 2008"
+ },
+ {
+  "group": "Deprecated or below current minimums",
+  "issue": "Accept TLS 1.0",
+  "services": 381507,
+  "why": "Deprecated by the IETF in 2021 (RFC 8996)"
+ },
+ {
+  "group": "Deprecated or below current minimums",
+  "issue": "Accept TLS 1.1",
+  "services": 428337,
+  "why": "Deprecated by the IETF in 2021 (RFC 8996)"
+ },
+ {
+  "group": "Deprecated or below current minimums",
+  "issue": "Use RSA-1024 certificates",
+  "services": 29426,
+  "why": "Not publicly factored, but below every current minimum"
+ },
+ {
+  "group": "Out of policy",
+  "issue": "Serve expired certificates",
+  "services": 171372,
+  "why": "Clients that check will reject them"
+ },
+ {
+  "group": "Out of policy",
+  "issue": "Serve self-signed certificates",
+  "services": 323009,
+  "why": "No public chain of trust"
+ },
+ {
+  "group": "Out of policy",
+  "issue": "Run end-of-life products, by version banner",
+  "services": 431070,
+  "why": "No more security updates from the vendor"
+ }
+]

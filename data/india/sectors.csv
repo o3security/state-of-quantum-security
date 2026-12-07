@@ -1,0 +1,7 @@
+sector_key,sector,view,tested,responded,didnt_respond,post_quantum,classical,no_tls13,post_quantum_pct,classical_pct,no_tls13_pct
+bank.in,Banks (.bank.in),every_hostname,15861,6497,9364,2400,3118,979,36.9,47.7,15.1
+gov.in,Government (.gov.in),every_hostname,17190,14401,2789,1211,9134,4056,8.4,63.4,28.2
+nic.in,Government (.nic.in),every_hostname,5239,2617,2622,58,1692,867,2.2,64.7,33.1
+res.in,Research institutions (.res.in),every_hostname,1645,847,798,248,449,150,29.3,53.0,17.7
+ac.in,Universities and colleges (.ac.in),every_hostname,14090,11255,2835,4378,4889,1988,38.9,43.4,17.7
+edu.in,Schools and education (.edu.in),every_hostname,9030,6625,2405,2821,3031,773,42.6,45.8,11.7

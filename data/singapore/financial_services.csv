@@ -1,0 +1,6 @@
+category_key,category,tested_status,register_source,firms_on_register,own_domain,no_domain,group_domain_only,domain_not_confirmed,already_tested_as_bank,not_operating,in_scope,websites_tested,responded,didnt_respond,post_quantum,post_quantum_pct,no_tls13,no_tls13_pct,dnssec_domains,dnssec_signed,dnssec_signed_pct,low_coverage,share_shown
+finance,Non-bank finance,tested,"MAS Financial Institutions Directory, no list date, read 8 December 2026",231,3,226,2,,,,231,3,3,0,1,,0,,3,2,,true,false
+insurance,Insurers,tested,"MAS Financial Institutions Directory, no list date, read 8 December 2026",108,40,5,56,,,7,101,38,35,3,26,74.3,4,11.4,38,6,15.8,false,true
+payments,Payment and e-money institutions,tested,"MAS Financial Institutions Directory, no list date, read 8 December 2026",246,84,68,92,2,,,246,83,82,1,55,67.1,2,2.4,83,13,15.7,false,true
+securities,Securities firms and markets,tested,"MAS Financial Institutions Directory, no list date, read 8 December 2026",313,72,46,191,1,2,1,312,72,72,0,54,,4,,71,10,,true,false
+telecom,Mobile network operators,tested,"Mobile network operators only; IMDA facilities-based operator licences, no list date available",4,4,,,,,,4,4,4,0,2,,0,,4,1,,false,false

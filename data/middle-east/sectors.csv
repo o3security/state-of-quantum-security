@@ -1,0 +1,4 @@
+sector_key,sector,view,tested,responded,didnt_respond,timed_out,post_quantum,post_quantum_pct
+gov,Government hostnames,every_hostname,27364,9401,17963,5581,3486,37.1
+bank,Bank websites,per_bank,199,188,11,2,94,50.0
+edu,University and education hostnames,every_hostname,36395,21651,14744,2765,8844,40.8

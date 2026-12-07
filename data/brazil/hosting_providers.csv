@@ -1,0 +1,18 @@
+provider,https_servers,post_quantum_pct,global_provider,charted,below_pct
+Amazon (other networks),507988,97.9,true,true,
+Akamai,123134,84.3,true,true,
+DMIT Cloud Services,9953,79.2,false,true,
+Google,17864,68.3,true,true,
+Power Line Datacenter,34806,63.6,false,true,
+Uscloud,18882,63.3,false,true,
+"Jsc ""Timeweb""",8058,41.9,false,true,
+AWS (cloud servers),107923,24.9,true,true,
+Claro,19015,23.7,false,true,
+Oracle,32964,21.7,true,true,
+Telefônica Brasil,19794,17.7,false,true,
+Microsoft,23010,17.5,true,true,
+Locaweb,24626,7.3,false,true,
+Algar Telecom,27518,4.7,false,true,
+TIM,16159,,,false,6.3
+MASTER,11408,,,false,4.5
+VERO,6133,,,false,8.3

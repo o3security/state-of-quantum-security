@@ -1,0 +1,2 @@
+scope,register,register_name,own_domain_tested,own_domains,group_domain_only,no_domain,responded,post_quantum,post_quantum_pct,no_tls13,no_tls13_pct,dnssec_domains,dnssec_signed,dnssec_signed_pct
+Brazil,148,Banco Central do Brasil register,107,107,40,1,93,70,75.3,7,7.5,104,18,17.3

@@ -1,0 +1,15 @@
+[
+ {
+  "scope": "India",
+  "chrome_ux_report_month": "October 2026",
+  "tested": 997315,
+  "responded": 931303,
+  "didnt_respond": 66012,
+  "timed_out": 0,
+  "post_quantum": 663795,
+  "post_quantum_pct": 71.3,
+  "classical_pct": 21.0,
+  "no_tls13_pct": 7.7,
+  "post_quantum_only_capable": 96
+ }
+]

@@ -1,0 +1,6 @@
+scope,responded,rsa_keys,ec_keys,ecdsa_pct,rsa2048_pct,rsa3072_plus_pct,rsa1024_or_less_pct
+HTTPS servers (Shodan),881780,730999,150781,,,,
+Websites people use (Chrome UX Report scan),444131,,,53.3,43.9,2.8,
+Government,2374,,,36.9,61.2,1.9,0
+Banks,70,,,20.0,74.3,5.7,0
+Education,3881,,,35.2,63.1,1.7,0

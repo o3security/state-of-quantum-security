@@ -1,0 +1,122 @@
+[
+ {
+  "kind": "plaintext",
+  "service": "Telnet",
+  "group": "Remote access",
+  "exposed": 22270,
+  "affected": 22270,
+  "why": "no encryption"
+ },
+ {
+  "kind": "plaintext",
+  "service": "PPTP VPN",
+  "group": "VPN",
+  "exposed": 18555,
+  "affected": 18555,
+  "why": "encryption broken for over a decade"
+ },
+ {
+  "kind": "plaintext",
+  "service": "FTP without TLS",
+  "group": "File transfer",
+  "exposed": 21327,
+  "affected": 14931,
+  "why": "no TLS offered"
+ },
+ {
+  "kind": "plaintext",
+  "service": "SMTP without STARTTLS (25)",
+  "group": "Mail",
+  "exposed": 18372,
+  "affected": 5976,
+  "why": "no STARTTLS offered"
+ },
+ {
+  "kind": "plaintext",
+  "service": "SIP signalling (5060)",
+  "group": "Telecom",
+  "exposed": 5511,
+  "affected": 5511,
+  "why": "plaintext port"
+ },
+ {
+  "kind": "plaintext",
+  "service": "MQTT (1883)",
+  "group": "IoT",
+  "exposed": 4667,
+  "affected": 4667,
+  "why": "plaintext port"
+ },
+ {
+  "kind": "plaintext",
+  "service": "rsync daemon",
+  "group": "File transfer",
+  "exposed": 1613,
+  "affected": 1613,
+  "why": "no encryption"
+ },
+ {
+  "kind": "plaintext",
+  "service": "Redis",
+  "group": "Databases",
+  "exposed": 981,
+  "affected": 981,
+  "why": "answers in plaintext"
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "Remote Desktop (RDP)",
+  "group": "Remote access",
+  "exposed": 14797,
+  "affected": 10143,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "FTP with TLS",
+  "group": "File transfer",
+  "exposed": 6396,
+  "affected": 938,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "SMTP with STARTTLS (25)",
+  "group": "Mail",
+  "exposed": 12396,
+  "affected": 801,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "IMAPS (993)",
+  "group": "Mail",
+  "exposed": 9538,
+  "affected": 504,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "WinRM over HTTPS",
+  "group": "Remote access",
+  "exposed": 3181,
+  "affected": 408,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "PostgreSQL",
+  "group": "Databases",
+  "exposed": 3878,
+  "affected": 19,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "Kubernetes API",
+  "group": "Containers",
+  "exposed": 9058,
+  "affected": 12,
+  "why": null
+ }
+]

@@ -1,0 +1,72 @@
+[
+ {
+  "scope": "all_servers",
+  "servers": 300377,
+  "post_quantum": 184436,
+  "post_quantum_pct": 61.4,
+  "mlkem": 32706,
+  "mlkem_pct": 10.9,
+  "sha1_kex_pct": null,
+  "host_keys": 296675
+ },
+ {
+  "scope": "Banks",
+  "servers": 1206,
+  "post_quantum": null,
+  "post_quantum_pct": 48.8,
+  "mlkem": null,
+  "mlkem_pct": 24.1,
+  "sha1_kex_pct": 29.6,
+  "host_keys": null
+ },
+ {
+  "scope": "Government (.gov.in)",
+  "servers": 347,
+  "post_quantum": null,
+  "post_quantum_pct": 64.6,
+  "mlkem": null,
+  "mlkem_pct": 15.6,
+  "sha1_kex_pct": 25.4,
+  "host_keys": null
+ },
+ {
+  "scope": "Research",
+  "servers": 265,
+  "post_quantum": null,
+  "post_quantum_pct": 37.0,
+  "mlkem": null,
+  "mlkem_pct": 18.9,
+  "sha1_kex_pct": 48.7,
+  "host_keys": null
+ },
+ {
+  "scope": "Universities",
+  "servers": 2510,
+  "post_quantum": null,
+  "post_quantum_pct": 41.4,
+  "mlkem": null,
+  "mlkem_pct": 17.6,
+  "sha1_kex_pct": 44.1,
+  "host_keys": null
+ },
+ {
+  "scope": "Education",
+  "servers": 1799,
+  "post_quantum": null,
+  "post_quantum_pct": 44.9,
+  "mlkem": null,
+  "mlkem_pct": 22.8,
+  "sha1_kex_pct": 38.4,
+  "host_keys": null
+ },
+ {
+  "scope": "Top 10K sites used in India",
+  "servers": 383,
+  "post_quantum": null,
+  "post_quantum_pct": 52.7,
+  "mlkem": null,
+  "mlkem_pct": 8.6,
+  "sha1_kex_pct": 30.5,
+  "host_keys": null
+ }
+]

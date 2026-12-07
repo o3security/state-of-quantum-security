@@ -1,0 +1,19 @@
+[
+ {
+  "scope": "Australia",
+  "register": 121,
+  "register_name": "APRA’s register of authorised deposit-taking institutions, industry-service ADIs excluded",
+  "own_domain_tested": 72,
+  "own_domains": 72,
+  "group_domain_only": 49,
+  "no_domain": 0,
+  "responded": 70,
+  "post_quantum": 52,
+  "post_quantum_pct": 74.3,
+  "no_tls13": 7,
+  "no_tls13_pct": 10.0,
+  "dnssec_domains": 72,
+  "dnssec_signed": 6,
+  "dnssec_signed_pct": 8.3
+ }
+]

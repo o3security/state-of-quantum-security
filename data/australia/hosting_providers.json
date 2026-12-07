@@ -1,0 +1,122 @@
+[
+ {
+  "provider": "Akamai",
+  "https_servers": 111439,
+  "post_quantum_pct": 84.9,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Google",
+  "https_servers": 21303,
+  "post_quantum_pct": 66.1,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Amazon (other networks)",
+  "https_servers": 87532,
+  "post_quantum_pct": 49.7,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Linode (Akamai cloud)",
+  "https_servers": 6707,
+  "post_quantum_pct": 42.3,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "OVHcloud",
+  "https_servers": 5790,
+  "post_quantum_pct": 30.9,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Oracle",
+  "https_servers": 9623,
+  "post_quantum_pct": 28.9,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "AWS (cloud servers)",
+  "https_servers": 282702,
+  "post_quantum_pct": 21.3,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Aussie Broadband",
+  "https_servers": 12105,
+  "post_quantum_pct": 20.8,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Vultr",
+  "https_servers": 16190,
+  "post_quantum_pct": 16.9,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "TPG",
+  "https_servers": 18032,
+  "post_quantum_pct": 16.7,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Microsoft",
+  "https_servers": 79212,
+  "post_quantum_pct": 13.6,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "DigitalOcean",
+  "https_servers": 19450,
+  "post_quantum_pct": 13.0,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Optus",
+  "https_servers": 7463,
+  "post_quantum_pct": 12.2,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Telstra",
+  "https_servers": 36893,
+  "post_quantum_pct": 5.2,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Cisco Webex",
+  "https_servers": 4851,
+  "post_quantum_pct": null,
+  "global_provider": null,
+  "charted": "false",
+  "below_pct": 4.3
+ }
+]

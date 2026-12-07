@@ -1,0 +1,82 @@
+[
+ {
+  "scope": "HTTPS servers (Shodan)",
+  "responded": 1987607,
+  "rsa_keys": 1702860,
+  "ec_keys": 284747,
+  "ecdsa_pct": null,
+  "rsa2048_pct": null,
+  "rsa3072_plus_pct": null,
+  "rsa1024_or_less_pct": null
+ },
+ {
+  "scope": "Websites people use (Chrome UX Report scan)",
+  "responded": 931303,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 55.2,
+  "rsa2048_pct": 41.5,
+  "rsa3072_plus_pct": 3.3,
+  "rsa1024_or_less_pct": null
+ },
+ {
+  "scope": "Banks",
+  "responded": 6497,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 13.8,
+  "rsa2048_pct": 81.2,
+  "rsa3072_plus_pct": 5.0,
+  "rsa1024_or_less_pct": 0
+ },
+ {
+  "scope": "Government (.gov.in)",
+  "responded": 14401,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 10.5,
+  "rsa2048_pct": 81.4,
+  "rsa3072_plus_pct": 8.1,
+  "rsa1024_or_less_pct": 0
+ },
+ {
+  "scope": "Government (.nic.in)",
+  "responded": 2617,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 11.1,
+  "rsa2048_pct": 81.4,
+  "rsa3072_plus_pct": 7.5,
+  "rsa1024_or_less_pct": 0
+ },
+ {
+  "scope": "Research",
+  "responded": 847,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 26.3,
+  "rsa2048_pct": 68.1,
+  "rsa3072_plus_pct": 5.4,
+  "rsa1024_or_less_pct": 0.1
+ },
+ {
+  "scope": "Universities",
+  "responded": 11255,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 31.7,
+  "rsa2048_pct": 61.7,
+  "rsa3072_plus_pct": 6.5,
+  "rsa1024_or_less_pct": 0.0
+ },
+ {
+  "scope": "Education",
+  "responded": 6625,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 36.3,
+  "rsa2048_pct": 58.8,
+  "rsa3072_plus_pct": 4.9,
+  "rsa1024_or_less_pct": 0.0
+ }
+]

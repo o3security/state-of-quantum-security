@@ -1,0 +1,62 @@
+[
+ {
+  "scope": "all_servers",
+  "tested": null,
+  "servers": 305793,
+  "post_quantum": 143474,
+  "post_quantum_pct": 46.9,
+  "mlkem": 36229,
+  "mlkem_pct": 11.8,
+  "sha1_kex": null,
+  "sha1_kex_pct": null,
+  "host_keys": 305793
+ },
+ {
+  "scope": "Government",
+  "tested": 27364,
+  "servers": 726,
+  "post_quantum": 353,
+  "post_quantum_pct": 48.6,
+  "mlkem": 208,
+  "mlkem_pct": 28.7,
+  "sha1_kex": 373,
+  "sha1_kex_pct": 51.4,
+  "host_keys": null
+ },
+ {
+  "scope": "Banks",
+  "tested": 398,
+  "servers": 9,
+  "post_quantum": null,
+  "post_quantum_pct": null,
+  "mlkem": null,
+  "mlkem_pct": null,
+  "sha1_kex": null,
+  "sha1_kex_pct": null,
+  "host_keys": null
+ },
+ {
+  "scope": "Universities and education",
+  "tested": 36394,
+  "servers": 6351,
+  "post_quantum": 3201,
+  "post_quantum_pct": 50.4,
+  "mlkem": 1652,
+  "mlkem_pct": 26.0,
+  "sha1_kex": 2900,
+  "sha1_kex_pct": 45.7,
+  "host_keys": null
+ },
+ {
+  "scope": "All",
+  "tested": 64156,
+  "servers": 7086,
+  "post_quantum": 3558,
+  "post_quantum_pct": 50.2,
+  "mlkem": 1860,
+  "mlkem_pct": 26.2,
+  "sha1_kex": 3278,
+  "sha1_kex_pct": 46.3,
+  "host_keys": null
+ }
+]

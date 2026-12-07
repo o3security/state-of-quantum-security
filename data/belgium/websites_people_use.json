@@ -1,0 +1,15 @@
+[
+ {
+  "scope": "Belgium",
+  "chrome_ux_report_month": "October 2026",
+  "tested": 291989,
+  "responded": 281638,
+  "didnt_respond": 10351,
+  "timed_out": 8179,
+  "post_quantum": 176708,
+  "post_quantum_pct": 62.7,
+  "classical_pct": 29.7,
+  "no_tls13_pct": 7.5,
+  "post_quantum_only_capable": 63
+ }
+]

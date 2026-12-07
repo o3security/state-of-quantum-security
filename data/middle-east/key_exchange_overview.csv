@@ -1,0 +1,10 @@
+asset_key,asset,responded,post_quantum,post_quantum_pct,basis
+crux,Websites people in the region use,384238,290086,75.5,Our scan of each country’s Chrome UX Report list
+https,HTTPS servers hosted in the region,455738,129168,28.3,"Shodan, by IP without a hostname"
+cdn,"…CDN edges (CloudFront, Akamai, Cloudflare)",62054,57571,92.8,"Shodan, by server software"
+self,"…nginx, Apache and IIS servers",81297,15262,18.8,"Shodan, by server software"
+gov,Government hostnames,9401,3486,37.1,Our scan
+bank,Bank websites (one per bank),188,94,50.0,Our scan
+edu,University and education hostnames,21651,8844,40.8,Our scan
+ssh,SSH servers,305793,143474,46.9,"Shodan, key-exchange list each server offers"
+ike,VPN gateways (IKE) on sector hostnames,203,0,0.0,"Our IKE test, by hostname; 561 more rejected both offers"

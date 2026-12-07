@@ -1,0 +1,20 @@
+[
+ {
+  "asset": "Certificates on HTTPS servers",
+  "count": 455738,
+  "algorithms": "RSA or elliptic-curve keys",
+  "post_quantum": 0
+ },
+ {
+  "asset": "SSH host keys",
+  "count": 305793,
+  "algorithms": "RSA, ECDSA, Ed25519 or DSA",
+  "post_quantum": 0
+ },
+ {
+  "asset": "DNSSEC-signed sector domains",
+  "count": 280,
+  "algorithms": "RSA or ECDSA signatures",
+  "post_quantum": 0
+ }
+]

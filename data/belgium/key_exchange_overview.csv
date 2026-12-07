@@ -1,0 +1,10 @@
+asset_key,asset,responded,post_quantum,post_quantum_pct,basis
+crux,Websites people in Belgium use,281638,176708,62.7,Our scan of the Chrome UX Report list for Belgium
+https,HTTPS servers hosted in Belgium,216569,101888,47.0,"Shodan, by IP without a hostname"
+cdn,"…CDN edges (CloudFront, Akamai)",16400,14639,89.3,"Shodan, by server software"
+self,"…nginx, Apache and IIS servers",55680,6505,11.7,"Shodan, by server software"
+gov,Government websites (one per domain),105,28,26.7,Our scan
+bank,Bank websites (one per bank),28,20,,Our scan
+edu,Education websites (one per domain),64,20,31.2,Our scan
+ssh,SSH servers,85535,61199,71.5,"Shodan, key-exchange list each server offers"
+ike,Sector hostnames with a VPN gateway (IKE) we could read,80,0,0.0,Our IKE probe

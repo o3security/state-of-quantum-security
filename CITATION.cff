@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this data or these reports, please cite them as below."
+type: dataset
+title: "The State of Quantum Security 2026"
+abstract: >-
+  Country and regional editions of O3 Security's 2026 study of post-quantum
+  cryptography readiness in Brazil, Belgium, Australia, Singapore, India and the
+  Middle East, with the global report. Aggregate figures on websites, government,
+  bank, education and financial-firm sites, SSH, VPN gateways, DNSSEC,
+  certificates, hosting providers and weak protocols, and the post-quantum
+  regulation each country has issued.
+authors:
+  - name: "O3 Security"
+    website: "https://o3.security"
+version: "2026.12"
+date-released: "2026-12-08"
+license: CC-BY-4.0
+url: "https://o3.security/quantum-exposure-index"
+keywords:
+  - post-quantum cryptography
+  - PQC
+  - quantum readiness
+  - TLS
+  - ML-KEM
+  - cryptographic inventory
+  - CBOM
+  - regulation

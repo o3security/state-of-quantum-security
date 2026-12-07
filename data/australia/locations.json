@@ -1,0 +1,44 @@
+[
+ {
+  "kind": "city",
+  "location": "Sydney",
+  "https_servers": 628561,
+  "post_quantum_pct": 25.7
+ },
+ {
+  "kind": "city",
+  "location": "Melbourne",
+  "https_servers": 126585,
+  "post_quantum_pct": 40.7
+ },
+ {
+  "kind": "city",
+  "location": "Brisbane",
+  "https_servers": 47475,
+  "post_quantum_pct": 59.3
+ },
+ {
+  "kind": "city",
+  "location": "Perth",
+  "https_servers": 25296,
+  "post_quantum_pct": 49.7
+ },
+ {
+  "kind": "city",
+  "location": "Frankston East",
+  "https_servers": 19279,
+  "post_quantum_pct": 83.6
+ },
+ {
+  "kind": "city",
+  "location": "Adelaide",
+  "https_servers": 11244,
+  "post_quantum_pct": 33.9
+ },
+ {
+  "kind": "city",
+  "location": "Canberra",
+  "https_servers": 6821,
+  "post_quantum_pct": 15.8
+ }
+]

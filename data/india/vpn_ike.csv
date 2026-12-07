@@ -1,0 +1,8 @@
+sector,hostnames_tested,responded,support_read,support_unknown,post_quantum,classical_ikev2,ikev1_only
+Banks (.bank.in),15861,130,19,111,0,15,4
+Government (.gov.in),17190,53,20,33,0,5,15
+Government (.nic.in),5239,0,0,0,0,0,0
+Research (.res.in),1645,70,11,59,0,0,11
+Universities (.ac.in),14090,393,57,336,0,28,29
+Education (.edu.in),9030,88,16,72,0,9,7
+All sector hostnames,63055,734,123,611,0,57,66

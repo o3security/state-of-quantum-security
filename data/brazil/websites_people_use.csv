@@ -1,0 +1,2 @@
+scope,chrome_ux_report_month,tested,responded,didnt_respond,timed_out,post_quantum,post_quantum_pct,classical_pct,no_tls13_pct,post_quantum_only_capable
+Brazil,October 2026,998767,936706,62061,47786,701381,74.9,20.0,5.1,106

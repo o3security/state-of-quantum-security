@@ -1,0 +1,10 @@
+asset_key,asset,responded,post_quantum,post_quantum_pct,basis
+crux,Websites people in Singapore use,164143,119191,72.6,Our scan of the Chrome UX Report list for Singapore
+https,HTTPS servers hosted in Singapore,1154504,334947,29.0,"Shodan, by IP without a hostname"
+cdn,"…CDN edges (CloudFront, Akamai, Cloudflare)",82880,77027,92.9,"Shodan, by server software"
+self,"…nginx, Apache and IIS servers",395179,49619,12.6,"Shodan, by server software"
+gov,Government websites (one per domain),460,410,89.1,Our scan
+bank,Bank websites (one per bank),17,11,,Our scan
+edu,Education websites (one per domain),521,338,64.9,Our scan
+ssh,SSH servers,616023,424715,68.9,"Shodan, key-exchange list each server offers"
+ike,Sector hostnames with a VPN gateway (IKE) we could read,10,0,,Our IKE probe

@@ -1,0 +1,123 @@
+[
+ {
+  "scope": "Saudi Arabia",
+  "register": 39,
+  "own_domain_tested": null,
+  "group_domain_only": 22,
+  "no_domain": 4,
+  "other_country": 0,
+  "no_response": 1,
+  "responded": 12,
+  "post_quantum": 2
+ },
+ {
+  "scope": "United Arab Emirates",
+  "register": 50,
+  "own_domain_tested": null,
+  "group_domain_only": 14,
+  "no_domain": 7,
+  "other_country": 0,
+  "no_response": 0,
+  "responded": 29,
+  "post_quantum": 14
+ },
+ {
+  "scope": "Qatar",
+  "register": 15,
+  "own_domain_tested": null,
+  "group_domain_only": 3,
+  "no_domain": 4,
+  "other_country": 0,
+  "no_response": 0,
+  "responded": 8,
+  "post_quantum": 5
+ },
+ {
+  "scope": "Kuwait",
+  "register": 20,
+  "own_domain_tested": null,
+  "group_domain_only": 7,
+  "no_domain": 0,
+  "other_country": 1,
+  "no_response": 1,
+  "responded": 11,
+  "post_quantum": 4
+ },
+ {
+  "scope": "Bahrain",
+  "register": 27,
+  "own_domain_tested": null,
+  "group_domain_only": 6,
+  "no_domain": 6,
+  "other_country": 1,
+  "no_response": 0,
+  "responded": 14,
+  "post_quantum": 10
+ },
+ {
+  "scope": "Oman",
+  "register": 16,
+  "own_domain_tested": null,
+  "group_domain_only": 4,
+  "no_domain": 6,
+  "other_country": 0,
+  "no_response": 0,
+  "responded": 6,
+  "post_quantum": 2
+ },
+ {
+  "scope": "Jordan",
+  "register": 23,
+  "own_domain_tested": null,
+  "group_domain_only": 3,
+  "no_domain": 5,
+  "other_country": 0,
+  "no_response": 0,
+  "responded": 15,
+  "post_quantum": 10
+ },
+ {
+  "scope": "Egypt",
+  "register": 35,
+  "own_domain_tested": null,
+  "group_domain_only": 2,
+  "no_domain": 18,
+  "other_country": 0,
+  "no_response": 0,
+  "responded": 15,
+  "post_quantum": 6
+ },
+ {
+  "scope": "Iraq",
+  "register": 75,
+  "own_domain_tested": null,
+  "group_domain_only": 3,
+  "no_domain": 15,
+  "other_country": 0,
+  "no_response": 9,
+  "responded": 48,
+  "post_quantum": 29
+ },
+ {
+  "scope": "Lebanon",
+  "register": 47,
+  "own_domain_tested": null,
+  "group_domain_only": 3,
+  "no_domain": 14,
+  "other_country": 0,
+  "no_response": 0,
+  "responded": 30,
+  "post_quantum": 12
+ },
+ {
+  "scope": "the Middle East",
+  "register": 347,
+  "own_domain_tested": 199,
+  "group_domain_only": null,
+  "no_domain": null,
+  "other_country": null,
+  "no_response": null,
+  "responded": null,
+  "post_quantum": null
+ }
+]

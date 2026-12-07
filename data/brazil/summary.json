@@ -1,0 +1,142 @@
+[
+ {
+  "metric": "edition",
+  "value": "Brazil",
+  "description": "Edition name."
+ },
+ {
+  "metric": "page_url",
+  "value": "https://o3.security/quantum-exposure-index/brazil",
+  "description": "Live page these files match."
+ },
+ {
+  "metric": "shodan_date",
+  "value": "2026-12-07",
+  "description": "Date of the Shodan scan data."
+ },
+ {
+  "metric": "scan_period",
+  "value": "December 2026",
+  "description": "When our own scans ran."
+ },
+ {
+  "metric": "tls_services",
+  "value": 2068963,
+  "description": "TLS services of every kind Shodan places in the country or region."
+ },
+ {
+  "metric": "https_servers",
+  "value": 1416172,
+  "description": "HTTPS servers Shodan places in the country or region."
+ },
+ {
+  "metric": "world_rank_by_https_servers",
+  "value": 7,
+  "description": "Rank by number of HTTPS servers among the 236 countries in Shodan's index."
+ },
+ {
+  "metric": "world_as_of",
+  "value": "2026-12-05",
+  "description": "Date of the world comparison figures."
+ },
+ {
+  "metric": "world_ssh_post_quantum_pct",
+  "value": 65.2,
+  "description": "SSH servers offering post-quantum key exchange, worldwide."
+ },
+ {
+  "metric": "world_ssh_mlkem_pct",
+  "value": 17.5,
+  "description": "SSH servers offering ML-KEM, worldwide."
+ },
+ {
+  "metric": "tls10",
+  "value": 295933,
+  "description": "TLS services still accepting TLS 1.0."
+ },
+ {
+  "metric": "tls10_pct",
+  "value": 14.3,
+  "description": "Share of TLS services still accepting TLS 1.0."
+ },
+ {
+  "metric": "world_tls10_pct",
+  "value": 12.2,
+  "description": "Share of TLS services accepting TLS 1.0, worldwide."
+ },
+ {
+  "metric": "organisation_domains_tested",
+  "value": 12187,
+  "description": "Government, bank and education organisation domains we tested (one main website each)."
+ },
+ {
+  "metric": "organisation_domains_responded",
+  "value": 8702,
+  "description": "Of those, how many responded."
+ },
+ {
+  "metric": "sector_hostnames_tested",
+  "value": 108115,
+  "description": "Government, bank and education hostnames we tested."
+ },
+ {
+  "metric": "hosts_retested",
+  "value": 100265,
+  "description": "Hosts that refused or timed out and were re-tested slowly through public resolvers."
+ },
+ {
+  "metric": "providers_min_servers",
+  "value": 5665,
+  "description": "Smallest provider charted, in HTTPS servers."
+ },
+ {
+  "metric": "providers_charted_servers",
+  "value": 975535,
+  "description": "HTTPS servers on the providers charted."
+ },
+ {
+  "metric": "providers_charted_pct",
+  "value": 68.9,
+  "description": "Their share of all HTTPS servers."
+ },
+ {
+  "metric": "global_providers_post_quantum_pct",
+  "value": 80.1,
+  "description": "Post-quantum share on the global providers charted, together."
+ },
+ {
+  "metric": "domestic_providers_post_quantum_pct",
+  "value": 34.7,
+  "description": "Post-quantum share on the domestic telecom and hosting networks charted, together."
+ },
+ {
+  "metric": "largest_provider",
+  "value": "Amazon (other networks)",
+  "description": "Provider hosting the most HTTPS servers."
+ },
+ {
+  "metric": "largest_provider_share_pct",
+  "value": 35.9,
+  "description": "Its share of the HTTPS servers."
+ },
+ {
+  "metric": "post_quantum_pct_without_largest_provider",
+  "value": 34.8,
+  "description": "Post-quantum share of the remaining HTTPS servers."
+ },
+ {
+  "metric": "ike_modp1024",
+  "value": 25,
+  "description": "Classical IKEv2 gateways that chose MODP-1024, a 1024-bit Diffie-Hellman group weak even against classical computers."
+ },
+ {
+  "metric": "financial_websites_tested",
+  "value": 791,
+  "description": "Financial-services and telecom websites tested."
+ },
+ {
+  "metric": "financial_websites_responded",
+  "value": 665,
+  "description": "Of those, how many responded."
+ }
+]

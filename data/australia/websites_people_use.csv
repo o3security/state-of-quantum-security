@@ -1,0 +1,2 @@
+scope,chrome_ux_report_month,tested,responded,didnt_respond,timed_out,post_quantum,post_quantum_pct,classical_pct,no_tls13_pct,post_quantum_only_capable
+Australia,October 2026,453506,444131,9375,5765,356715,80.3,14.7,4.9,50

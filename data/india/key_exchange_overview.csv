@@ -1,0 +1,9 @@
+asset_key,asset,responded,post_quantum,post_quantum_pct,basis
+crux,Websites India uses,931303,663795,71.3,Our scan of the Chrome UX Report list for India
+https,HTTPS servers hosted in India,1987607,1249687,62.9,"Shodan, by IP without a hostname"
+cdn,"…CDN edges (CloudFront, Akamai)",501872,473286,94.3,"Shodan, by server software"
+self,"…nginx, Apache and IIS servers",358083,83161,23.2,"Shodan, by server software"
+bank,Bank hostnames (.bank.in),6497,2400,36.9,Our scan
+gov,Government hostnames (.gov.in),14401,1211,8.4,Our scan
+ssh,SSH servers,300377,184436,61.4,"Shodan, key-exchange list each server offers"
+ike,VPN gateways (IKE) on sector hostnames,123,0,0.0,"Our IKE test, by hostname; 611 more rejected both offers"

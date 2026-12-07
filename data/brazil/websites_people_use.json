@@ -1,0 +1,15 @@
+[
+ {
+  "scope": "Brazil",
+  "chrome_ux_report_month": "October 2026",
+  "tested": 998767,
+  "responded": 936706,
+  "didnt_respond": 62061,
+  "timed_out": 47786,
+  "post_quantum": 701381,
+  "post_quantum_pct": 74.9,
+  "classical_pct": 20.0,
+  "no_tls13_pct": 5.1,
+  "post_quantum_only_capable": 106
+ }
+]

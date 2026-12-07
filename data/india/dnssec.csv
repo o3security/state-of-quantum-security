@@ -1,0 +1,8 @@
+scope,domains,signed,signed_pct,most_common_algorithm,most_common_algorithm_pct
+Banks,1316,209,15.9,ECDSA P-256,87.1
+Government (.gov.in),2272,5,0.2,ECDSA P-256,
+Government (.nic.in),2326,0,0.0,,
+Research,260,1,0.4,RSA/SHA-256,
+Universities,4806,8,0.2,ECDSA P-256,
+Education,3514,7,0.2,ECDSA P-256,
+Top 100K sites used in India,64754,2696,4.2,ECDSA P-256,83.0

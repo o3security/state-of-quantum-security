@@ -1,0 +1,4 @@
+scope,domains,signed,signed_pct,most_common_algorithm,most_common_algorithm_pct
+Government,9361,667,7.1,ECDSA P-256,79.2
+Banks,104,18,17.3,ECDSA P-256,
+Education,1288,113,8.8,ECDSA P-256,75.2

@@ -1,0 +1,7 @@
+group,issue,services,why
+Broken,Accept SSLv3,11578,Broken by POODLE in 2014
+Broken,"Use SHA-1 signed certificates, including self-signed",17960,Chosen-prefix collisions shown in 2020
+Deprecated or below current minimums,Accept TLS 1.0,105441,Deprecated by the IETF in 2021 (RFC 8996)
+Deprecated or below current minimums,Use RSA-1024 certificates,13129,"Not publicly factored, but below every current minimum"
+Out of policy,Serve expired certificates,59946,Clients that check will reject them
+Out of policy,"Run end-of-life products, by version banner",89314,No more security updates from the vendor

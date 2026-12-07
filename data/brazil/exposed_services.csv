@@ -1,0 +1,20 @@
+kind,service,group,exposed,affected,why
+plaintext,Telnet,Remote access,126317,126317,no encryption
+plaintext,PPTP VPN,VPN,94592,94592,encryption broken for over a decade
+plaintext,SIP signalling (5060),Telecom,94302,94302,plaintext port
+plaintext,FTP without TLS,File transfer,120199,58097,no TLS offered
+plaintext,SMTP without STARTTLS (25),Mail,32253,13152,no STARTTLS offered
+plaintext,PostgreSQL without TLS,Databases,15671,10153,no TLS negotiated
+plaintext,rsync daemon,File transfer,7918,7918,no encryption
+plaintext,MQTT (1883),IoT,7056,7056,plaintext port
+plaintext,Mail submission without STARTTLS (587),Mail,25914,6643,no STARTTLS offered
+plaintext,Redis,Databases,2561,2561,answers in plaintext
+legacy_tls,FTP with TLS,File transfer,62102,36411,
+legacy_tls,"Remote Desktop (RDP, 3389)",Remote access,30329,26712,
+legacy_tls,IMAPS (993),Mail,20063,6064,
+legacy_tls,Mail submission with STARTTLS (587),Mail,19271,5306,
+legacy_tls,SMTP with STARTTLS (25),Mail,19101,3496,
+legacy_tls,WinRM over HTTPS (5986),Remote access,3207,1291,
+legacy_tls,PostgreSQL with TLS,Databases,5518,393,
+legacy_tls,Kubelet (10250),Containers,3474,176,
+legacy_tls,"Kubernetes API, any port",Containers,9163,3,

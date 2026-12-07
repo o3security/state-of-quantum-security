@@ -1,0 +1,20 @@
+[
+ {
+  "asset": "Certificates on HTTPS servers",
+  "count": 1154504,
+  "algorithms": "RSA or elliptic-curve keys",
+  "post_quantum": 0
+ },
+ {
+  "asset": "SSH host keys presented to Shodan",
+  "count": 615977,
+  "algorithms": "RSA, ECDSA, Ed25519 or DSA",
+  "post_quantum": 0
+ },
+ {
+  "asset": "DNSSEC-signed sector domains",
+  "count": 578,
+  "algorithms": "RSA or ECDSA signatures",
+  "post_quantum": 0
+ }
+]

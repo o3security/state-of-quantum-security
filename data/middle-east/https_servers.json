@@ -1,0 +1,34 @@
+[
+ {
+  "group": "all",
+  "label": "All HTTPS servers",
+  "servers": 455738,
+  "post_quantum": 129168,
+  "post_quantum_pct": 28.3,
+  "world_post_quantum_pct": 38.7
+ },
+ {
+  "group": "cdn_edges",
+  "label": "CDN edges (CloudFront, Akamai, Cloudflare)",
+  "servers": 62054,
+  "post_quantum": 57571,
+  "post_quantum_pct": 92.8,
+  "world_post_quantum_pct": null
+ },
+ {
+  "group": "self_managed",
+  "label": "nginx, Apache httpd and IIS servers",
+  "servers": 81297,
+  "post_quantum": 15262,
+  "post_quantum_pct": 18.8,
+  "world_post_quantum_pct": 18.9
+ },
+ {
+  "group": "kubernetes_api",
+  "label": "Kubernetes API servers",
+  "servers": 0,
+  "post_quantum": null,
+  "post_quantum_pct": 0,
+  "world_post_quantum_pct": null
+ }
+]

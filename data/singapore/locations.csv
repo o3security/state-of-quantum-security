@@ -1,0 +1,9 @@
+kind,location,https_servers,post_quantum_pct
+cloud,Google Cloud,37221,61.2
+cloud,Oracle Cloud,11842,35.0
+cloud,Vultr,22978,29.8
+cloud,AWS,369647,25.8
+cloud,Linode,16303,21.0
+cloud,Alibaba Cloud,100194,15.9
+cloud,Microsoft Azure,56263,13.8
+cloud,DigitalOcean,113050,11.4

@@ -1,0 +1,58 @@
+[
+ {
+  "provider": "Akamai",
+  "https_servers": 29183,
+  "post_quantum_pct": 83.8,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Google",
+  "https_servers": 14846,
+  "post_quantum_pct": 77.8,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Amazon (AWS and CloudFront)",
+  "https_servers": 49290,
+  "post_quantum_pct": 66.4,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "INFRA-AW (Etisalat-group hosting)",
+  "https_servers": 45305,
+  "post_quantum_pct": 43.5,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Hetzner",
+  "https_servers": 24472,
+  "post_quantum_pct": 41.5,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Oracle",
+  "https_servers": 18304,
+  "post_quantum_pct": 19.5,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Microsoft",
+  "https_servers": 25311,
+  "post_quantum_pct": 11.0,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Alibaba Cloud",
+  "https_servers": 6706,
+  "post_quantum_pct": 9.8,
+  "global_provider": "true",
+  "charted": "true"
+ }
+]

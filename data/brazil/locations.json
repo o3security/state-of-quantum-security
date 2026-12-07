@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "city",
+  "location": "São Paulo",
+  "https_servers": 858109,
+  "post_quantum_pct": 68.7
+ },
+ {
+  "kind": "city",
+  "location": "Rio de Janeiro",
+  "https_servers": 118597,
+  "post_quantum_pct": 60.9
+ },
+ {
+  "kind": "city",
+  "location": "Fortaleza",
+  "https_servers": 42361,
+  "post_quantum_pct": 70.6
+ },
+ {
+  "kind": "city",
+  "location": "Curitiba",
+  "https_servers": 24483,
+  "post_quantum_pct": 62.3
+ },
+ {
+  "kind": "city",
+  "location": "Brasília",
+  "https_servers": 21797,
+  "post_quantum_pct": 39.6
+ },
+ {
+  "kind": "city",
+  "location": "Salvador",
+  "https_servers": 16293,
+  "post_quantum_pct": 49.2
+ },
+ {
+  "kind": "city",
+  "location": "Porto Alegre",
+  "https_servers": 15772,
+  "post_quantum_pct": 60.5
+ },
+ {
+  "kind": "city",
+  "location": "Campinas",
+  "https_servers": 9591,
+  "post_quantum_pct": 11.6
+ }
+]

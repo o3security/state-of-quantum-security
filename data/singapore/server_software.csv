@@ -1,0 +1,13 @@
+software,https_servers,post_quantum_pct,charted,below_pct
+Amazon CloudFront,25605,99.7,true,
+Cloudflare,3859,99.1,true,
+Kubernetes API,13994,95.6,true,
+Akamai,53416,89.2,true,
+OpenResty,17644,55.4,true,
+Citrix NetScaler,10406,51.0,true,
+nginx,295595,15.3,true,
+AWS load balancer,113165,11.7,true,
+Microsoft IIS,9952,7.1,true,
+Apache httpd,89632,4.1,true,
+Tengine,4669,0.7,true,
+Windows HTTP.sys,7285,,false,0.2

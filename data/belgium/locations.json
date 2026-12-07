@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "city",
+  "location": "Brussels",
+  "https_servers": 123577,
+  "post_quantum_pct": 72.5
+ },
+ {
+  "kind": "city",
+  "location": "Antwerpen",
+  "https_servers": 58280,
+  "post_quantum_pct": 9.9
+ },
+ {
+  "kind": "city",
+  "location": "Wortegem",
+  "https_servers": 9310,
+  "post_quantum_pct": 13.3
+ },
+ {
+  "kind": "city",
+  "location": "Schaerbeek",
+  "https_servers": 2339,
+  "post_quantum_pct": 41.0
+ },
+ {
+  "kind": "city",
+  "location": "Zaventem",
+  "https_servers": 1390,
+  "post_quantum_pct": 25.8
+ },
+ {
+  "kind": "city",
+  "location": "Gent",
+  "https_servers": 1251,
+  "post_quantum_pct": 20.9
+ },
+ {
+  "kind": "city",
+  "location": "Namur",
+  "https_servers": 1179,
+  "post_quantum_pct": 16.0
+ },
+ {
+  "kind": "city",
+  "location": "Woluwe-Saint-Lambert",
+  "https_servers": 1042,
+  "post_quantum_pct": 29.6
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "metric": "edition",
+  "value": "India",
+  "description": "Edition name."
+ },
+ {
+  "metric": "page_url",
+  "value": "https://o3.security/quantum-exposure-index/india",
+  "description": "Live page these files match."
+ },
+ {
+  "metric": "shodan_date",
+  "value": "2026-12-06",
+  "description": "Date of the Shodan scan data."
+ },
+ {
+  "metric": "scan_period",
+  "value": "6 to 7 December 2026",
+  "description": "When our own scans ran."
+ },
+ {
+  "metric": "tls_services",
+  "value": 2443996,
+  "description": "TLS services of every kind Shodan places in the country or region."
+ },
+ {
+  "metric": "https_servers",
+  "value": 1987607,
+  "description": "HTTPS servers Shodan places in the country or region."
+ },
+ {
+  "metric": "world_rank_by_https_servers",
+  "value": 4,
+  "description": "Rank by number of HTTPS servers among the 236 countries in Shodan's index."
+ },
+ {
+  "metric": "world_as_of",
+  "value": "2026-12-05",
+  "description": "Date of the world comparison figures."
+ },
+ {
+  "metric": "world_ssh_post_quantum_pct",
+  "value": 65.2,
+  "description": "SSH servers offering post-quantum key exchange, worldwide."
+ },
+ {
+  "metric": "world_ssh_mlkem_pct",
+  "value": 17.5,
+  "description": "SSH servers offering ML-KEM, worldwide."
+ },
+ {
+  "metric": "tls10",
+  "value": 381507,
+  "description": "TLS services still accepting TLS 1.0."
+ },
+ {
+  "metric": "tls10_pct",
+  "value": 15.6,
+  "description": "Share of TLS services still accepting TLS 1.0."
+ },
+ {
+  "metric": "world_tls10_pct",
+  "value": 12.2,
+  "description": "Share of TLS services accepting TLS 1.0, worldwide."
+ },
+ {
+  "metric": "sector_hostnames_tested",
+  "value": 63055,
+  "description": "Government, bank and education hostnames we tested."
+ },
+ {
+  "metric": "sector_hostnames_responded",
+  "value": 42242,
+  "description": "Of those, how many responded."
+ },
+ {
+  "metric": "hosts_retested",
+  "value": 14624,
+  "description": "Hosts that refused or timed out and were re-tested slowly through public resolvers."
+ },
+ {
+  "metric": "providers_min_servers",
+  "value": 3000,
+  "description": "Smallest provider charted, in HTTPS servers."
+ },
+ {
+  "metric": "domestic_providers_post_quantum_pct",
+  "value": 19.1,
+  "description": "Post-quantum share on the domestic telecom and hosting networks charted, together."
+ },
+ {
+  "metric": "ike_modp1024",
+  "value": 27,
+  "description": "Classical IKEv2 gateways that chose MODP-1024, a 1024-bit Diffie-Hellman group weak even against classical computers."
+ },
+ {
+  "metric": "ike_top_site_hostnames_left_out",
+  "value": 8481,
+  "description": "India only: top-site hostnames also tested but left out of the IKE table."
+ },
+ {
+  "metric": "gov_in_from_chrome_list_pct",
+  "value": 89.7,
+  "description": "Share of .gov.in names that came from the Chrome UX Report list."
+ },
+ {
+  "metric": "gov_in_cert_log_only",
+  "value": 1774,
+  "description": ".gov.in names found only in certificate logs and passive DNS."
+ },
+ {
+  "metric": "gov_in_chrome_list_only_responded",
+  "value": 13971,
+  "description": ".gov.in hosts on the Chrome UX Report list alone that responded."
+ },
+ {
+  "metric": "gov_in_chrome_list_only_post_quantum_pct",
+  "value": 7.5,
+  "description": "Their post-quantum share."
+ },
+ {
+  "metric": "financial_websites_tested",
+  "value": 161,
+  "description": "Financial-services and telecom websites tested."
+ },
+ {
+  "metric": "financial_websites_responded",
+  "value": 154,
+  "description": "Of those, how many responded."
+ }
+]

@@ -1,0 +1,6 @@
+scope,servers,post_quantum,post_quantum_pct,mlkem,mlkem_pct,sha1_kex,sha1_kex_pct,host_keys
+all_servers,616023,424715,68.9,77335,12.6,,,615977
+Government,4,4,,2,,0,,
+Banks,0,0,,0,,0,,
+Education,566,345,61.0,250,44.2,199,35.2,
+All,570,349,61.2,252,44.2,199,34.9,

@@ -1,0 +1,42 @@
+[
+ {
+  "sector": "Government",
+  "hostnames_tested": 18988,
+  "responded": 80,
+  "support_read": 29,
+  "support_unknown": 51,
+  "post_quantum": 0,
+  "classical_ikev2": 20,
+  "ikev1_only": 9
+ },
+ {
+  "sector": "Education",
+  "hostnames_tested": 17599,
+  "responded": 100,
+  "support_read": 47,
+  "support_unknown": 53,
+  "post_quantum": 0,
+  "classical_ikev2": 31,
+  "ikev1_only": 16
+ },
+ {
+  "sector": "Bank (no gateway responded)",
+  "hostnames_tested": 144,
+  "responded": 0,
+  "support_read": null,
+  "support_unknown": null,
+  "post_quantum": null,
+  "classical_ikev2": null,
+  "ikev1_only": null
+ },
+ {
+  "sector": "All sector hostnames",
+  "hostnames_tested": 36731,
+  "responded": 180,
+  "support_read": 76,
+  "support_unknown": 104,
+  "post_quantum": 0,
+  "classical_ikev2": 51,
+  "ikev1_only": 25
+ }
+]

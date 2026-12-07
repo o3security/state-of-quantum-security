@@ -1,0 +1,7 @@
+category_key,category,countries,tested,responded,post_quantum,post_quantum_pct,largest_country,largest_country_responded
+finance,Finance and exchange companies,sa ae kw om,130,118,50,42.4,ae,42
+insurance,Insurers,sa ae qa kw om,71,68,34,50.0,ae,23
+payments,Payment and e-money firms,sa kw jo iq,75,68,40,58.8,sa,24
+securities,Securities firms and markets,sa ae qa bh om,163,159,93,58.5,sa,109
+telecom,Telecom operators,sa ae qa kw bh om jo eg iq lb,23,22,6,,bh,3
+all_financial,All financial categories (registers covered well),sa ae qa kw bh om jo iq,439,413,217,52.5,sa,176

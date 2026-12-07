@@ -1,0 +1,4 @@
+scope,domains,signed,signed_pct,most_common_algorithm,most_common_algorithm_pct
+Government,2740,219,8.0,RSA/SHA-256,64.8
+Banks,189,21,11.1,ECDSA P-256,
+Universities and education,2892,40,1.4,ECDSA P-256,52.5

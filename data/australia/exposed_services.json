@@ -1,0 +1,154 @@
+[
+ {
+  "kind": "plaintext",
+  "service": "SIP signalling (5060)",
+  "group": "Telecom",
+  "exposed": 158327,
+  "affected": 158327,
+  "why": "plaintext port"
+ },
+ {
+  "kind": "plaintext",
+  "service": "PPTP VPN",
+  "group": "VPN",
+  "exposed": 21498,
+  "affected": 21498,
+  "why": "encryption broken for over a decade"
+ },
+ {
+  "kind": "plaintext",
+  "service": "FTP without TLS",
+  "group": "File transfer",
+  "exposed": 34051,
+  "affected": 16801,
+  "why": "no TLS offered"
+ },
+ {
+  "kind": "plaintext",
+  "service": "SMTP without STARTTLS (25)",
+  "group": "Mail",
+  "exposed": 32592,
+  "affected": 12453,
+  "why": "no STARTTLS offered"
+ },
+ {
+  "kind": "plaintext",
+  "service": "Telnet",
+  "group": "Remote access",
+  "exposed": 5092,
+  "affected": 5092,
+  "why": "no encryption"
+ },
+ {
+  "kind": "plaintext",
+  "service": "Mail submission without STARTTLS (587)",
+  "group": "Mail",
+  "exposed": 25490,
+  "affected": 4055,
+  "why": "no STARTTLS offered"
+ },
+ {
+  "kind": "plaintext",
+  "service": "MQTT (1883)",
+  "group": "IoT",
+  "exposed": 3041,
+  "affected": 3041,
+  "why": "plaintext port"
+ },
+ {
+  "kind": "plaintext",
+  "service": "PostgreSQL without TLS",
+  "group": "Databases",
+  "exposed": 4393,
+  "affected": 1982,
+  "why": "no TLS negotiated"
+ },
+ {
+  "kind": "plaintext",
+  "service": "rsync daemon",
+  "group": "File transfer",
+  "exposed": 1639,
+  "affected": 1639,
+  "why": "no encryption"
+ },
+ {
+  "kind": "plaintext",
+  "service": "Redis",
+  "group": "Databases",
+  "exposed": 1410,
+  "affected": 1410,
+  "why": "answers in plaintext"
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "Remote Desktop (RDP, 3389)",
+  "group": "Remote access",
+  "exposed": 13056,
+  "affected": 9771,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "FTP with TLS",
+  "group": "File transfer",
+  "exposed": 17250,
+  "affected": 7417,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "IMAPS (993)",
+  "group": "Mail",
+  "exposed": 23256,
+  "affected": 6519,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "Mail submission with STARTTLS (587)",
+  "group": "Mail",
+  "exposed": 21435,
+  "affected": 5966,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "SMTP with STARTTLS (25)",
+  "group": "Mail",
+  "exposed": 20139,
+  "affected": 3848,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "WinRM over HTTPS (5986)",
+  "group": "Remote access",
+  "exposed": 1009,
+  "affected": 196,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "PostgreSQL with TLS",
+  "group": "Databases",
+  "exposed": 2411,
+  "affected": 63,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "Kubelet (10250)",
+  "group": "Containers",
+  "exposed": 2231,
+  "affected": 21,
+  "why": null
+ },
+ {
+  "kind": "legacy_tls",
+  "service": "Kubernetes API, any port",
+  "group": "Containers",
+  "exposed": 11562,
+  "affected": 2,
+  "why": null
+ }
+]

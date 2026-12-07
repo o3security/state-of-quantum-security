@@ -1,0 +1,138 @@
+[
+ {
+  "provider": "Amazon (other networks)",
+  "https_servers": 507988,
+  "post_quantum_pct": 97.9,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Akamai",
+  "https_servers": 123134,
+  "post_quantum_pct": 84.3,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "DMIT Cloud Services",
+  "https_servers": 9953,
+  "post_quantum_pct": 79.2,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Google",
+  "https_servers": 17864,
+  "post_quantum_pct": 68.3,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Power Line Datacenter",
+  "https_servers": 34806,
+  "post_quantum_pct": 63.6,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Uscloud",
+  "https_servers": 18882,
+  "post_quantum_pct": 63.3,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Jsc \"Timeweb\"",
+  "https_servers": 8058,
+  "post_quantum_pct": 41.9,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "AWS (cloud servers)",
+  "https_servers": 107923,
+  "post_quantum_pct": 24.9,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Claro",
+  "https_servers": 19015,
+  "post_quantum_pct": 23.7,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Oracle",
+  "https_servers": 32964,
+  "post_quantum_pct": 21.7,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Telefônica Brasil",
+  "https_servers": 19794,
+  "post_quantum_pct": 17.7,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Microsoft",
+  "https_servers": 23010,
+  "post_quantum_pct": 17.5,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Locaweb",
+  "https_servers": 24626,
+  "post_quantum_pct": 7.3,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Algar Telecom",
+  "https_servers": 27518,
+  "post_quantum_pct": 4.7,
+  "global_provider": "false",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "TIM",
+  "https_servers": 16159,
+  "post_quantum_pct": null,
+  "global_provider": null,
+  "charted": "false",
+  "below_pct": 6.3
+ },
+ {
+  "provider": "MASTER",
+  "https_servers": 11408,
+  "post_quantum_pct": null,
+  "global_provider": null,
+  "charted": "false",
+  "below_pct": 4.5
+ },
+ {
+  "provider": "VERO",
+  "https_servers": 6133,
+  "post_quantum_pct": null,
+  "global_provider": null,
+  "charted": "false",
+  "below_pct": 8.3
+ }
+]

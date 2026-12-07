@@ -1,0 +1,23 @@
+[
+ {
+  "scope": "Government",
+  "domains": 96,
+  "signed": 29,
+  "signed_pct": 30.2,
+  "most_common_algorithm": "ECDSA P-256"
+ },
+ {
+  "scope": "Banks",
+  "domains": 29,
+  "signed": 9,
+  "signed_pct": null,
+  "most_common_algorithm": "ECDSA P-256"
+ },
+ {
+  "scope": "Education",
+  "domains": 65,
+  "signed": 13,
+  "signed_pct": 20.0,
+  "most_common_algorithm": "RSA/SHA-256"
+ }
+]

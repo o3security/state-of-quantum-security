@@ -1,0 +1,51 @@
+country_code,category_key,category,tested_status,note,firms_on_register,own_domain,no_domain,group_domain_only,domain_not_confirmed,already_tested_as_bank,not_operating,in_scope,websites_tested,responded,didnt_respond,post_quantum,post_quantum_pct,no_tls13,no_tls13_pct,dnssec_domains,dnssec_signed,dnssec_signed_pct,low_coverage,share_shown
+sa,finance,Finance and exchange companies,tested,,103,40,61,1,1,,,103,40,32,8,12,37.5,7,21.9,37,15,40.5,false,true
+ae,finance,Finance and exchange companies,tested,,80,43,35,2,,,,80,43,42,1,20,47.6,6,14.3,43,1,2.3,false,true
+qa,finance,Finance and exchange companies,not_tested,no register read,,,,,,,,,,,,,,,,,,,,
+kw,finance,Finance and exchange companies,tested,,30,26,4,,,,,30,26,25,1,14,,8,,26,0,,false,false
+bh,finance,Finance and exchange companies,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+om,finance,Finance and exchange companies,tested,,22,21,1,,,,,22,21,19,2,4,,3,,16,0,,false,false
+jo,finance,Finance and exchange companies,tested,,18,2,13,,,,3,15,2,2,0,1,,0,,2,0,,true,false
+eg,finance,Finance and exchange companies,no_websites,register lists no websites,575,,575,,,,,575,0,0,0,0,,0,,0,0,,false,false
+iq,finance,Finance and exchange companies,tested,,567,86,462,1,18,,,567,86,66,20,34,,0,,69,0,,true,false
+lb,finance,Finance and exchange companies,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+sa,insurance,Insurers,tested,,30,11,18,1,,,,30,11,11,0,3,,5,,10,0,,false,false
+ae,insurance,Insurers,tested,,58,25,17,16,,,,58,24,23,1,14,,3,,24,2,,false,false
+qa,insurance,Insurers,tested,,11,8,3,,,,,11,7,7,0,4,,1,,7,0,,false,false
+kw,insurance,Insurers,tested,,39,12,12,4,,,11,28,12,12,0,6,,2,,12,0,,false,false
+bh,insurance,Insurers,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+om,insurance,Insurers,tested,,17,17,,,,,,17,17,15,2,7,,3,,13,0,,false,false
+jo,insurance,Insurers,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+eg,insurance,Insurers,no_websites,register lists no websites,38,,38,,,,,38,0,0,0,0,,0,,0,0,,false,false
+iq,insurance,Insurers,not_tested,no register read,,,,,,,,,,,,,,,,,,,,
+lb,insurance,Insurers,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+sa,payments,Payment and e-money firms,tested,,34,26,3,5,,,,34,26,24,2,13,,5,,26,9,,false,false
+ae,payments,Payment and e-money firms,tested,,43,8,17,18,,,,43,8,8,0,4,,2,,8,0,,true,false
+qa,payments,Payment and e-money firms,not_tested,no register read,,,,,,,,,,,,,,,,,,,,
+kw,payments,Payment and e-money firms,tested,,18,17,1,,,,,18,17,17,0,10,,3,,17,0,,false,false
+bh,payments,Payment and e-money firms,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+om,payments,Payment and e-money firms,not_tested,no register read,,,,,,,,,,,,,,,,,,,,
+jo,payments,Payment and e-money firms,tested,,17,13,,3,,,1,16,13,10,3,7,,1,,11,2,,false,false
+eg,payments,Payment and e-money firms,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+iq,payments,Payment and e-money firms,tested,,22,19,1,,2,,,22,19,17,2,10,,2,,19,0,,false,false
+lb,payments,Payment and e-money firms,not_tested,register blocked,,,,,,,,,,,,,,,,,,,,
+sa,securities,Securities firms and markets,tested,,248,112,44,30,1,1,60,188,112,109,3,67,61.5,13,11.9,108,5,4.6,false,true
+ae,securities,Securities firms and markets,tested,,30,13,4,13,,,,30,13,12,1,8,,0,,13,0,,false,false
+qa,securities,Securities firms and markets,tested,,26,13,11,,1,1,,26,13,13,0,6,,2,,13,1,,false,false
+kw,securities,Securities firms and markets,not_tested,no register read,,,,,,,,,,,,,,,,,,,,
+bh,securities,Securities firms and markets,tested,,2,2,,,,,,2,2,2,0,2,,0,,2,0,,false,false
+om,securities,Securities firms and markets,tested,,25,23,2,,,,,25,23,23,0,10,,4,,22,0,,false,false
+jo,securities,Securities firms and markets,tested,,52,2,50,,,,,52,2,2,0,0,,0,,2,0,,true,false
+eg,securities,Securities firms and markets,tested,,127,2,125,,,,,127,1,1,0,0,,1,,1,0,,true,false
+iq,securities,Securities firms and markets,tested,,41,9,29,1,2,,,41,9,4,5,3,,0,,5,1,,true,false
+lb,securities,Securities firms and markets,no_websites,register lists no websites,13,,13,,,,,13,0,0,0,0,,0,,0,0,,false,false
+sa,telecom,Telecom operators,tested,,3,1,2,,,,,3,1,1,0,1,,0,,1,0,,false,false
+ae,telecom,Telecom operators,tested,,2,2,,,,,,2,2,2,0,0,,2,,2,0,,false,false
+qa,telecom,Telecom operators,tested,,2,2,,,,,,2,2,2,0,1,,1,,2,0,,false,false
+kw,telecom,Telecom operators,tested,,3,1,1,1,,,,3,1,1,0,0,,0,,1,0,,false,false
+bh,telecom,Telecom operators,tested,,3,3,,,,,,3,3,3,0,2,,0,,3,1,,false,false
+om,telecom,Telecom operators,tested,,3,3,,,,,,3,3,3,0,1,,2,,0,0,,false,false
+jo,telecom,Telecom operators,tested,,3,2,,1,,,,3,2,2,0,0,,1,,2,0,,false,false
+eg,telecom,Telecom operators,tested,,4,4,,,,,,4,4,3,1,0,,3,,4,0,,false,false
+iq,telecom,Telecom operators,tested,,3,2,,1,,,,3,2,2,0,1,,1,,2,0,,false,false
+lb,telecom,Telecom operators,tested,,3,3,,,,,,3,3,3,0,0,,1,,3,0,,false,false

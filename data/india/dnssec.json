@@ -1,0 +1,58 @@
+[
+ {
+  "scope": "Banks",
+  "domains": 1316,
+  "signed": 209,
+  "signed_pct": 15.9,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": 87.1
+ },
+ {
+  "scope": "Government (.gov.in)",
+  "domains": 2272,
+  "signed": 5,
+  "signed_pct": 0.2,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": null
+ },
+ {
+  "scope": "Government (.nic.in)",
+  "domains": 2326,
+  "signed": 0,
+  "signed_pct": 0.0,
+  "most_common_algorithm": null,
+  "most_common_algorithm_pct": null
+ },
+ {
+  "scope": "Research",
+  "domains": 260,
+  "signed": 1,
+  "signed_pct": 0.4,
+  "most_common_algorithm": "RSA/SHA-256",
+  "most_common_algorithm_pct": null
+ },
+ {
+  "scope": "Universities",
+  "domains": 4806,
+  "signed": 8,
+  "signed_pct": 0.2,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": null
+ },
+ {
+  "scope": "Education",
+  "domains": 3514,
+  "signed": 7,
+  "signed_pct": 0.2,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": null
+ },
+ {
+  "scope": "Top 100K sites used in India",
+  "domains": 64754,
+  "signed": 2696,
+  "signed_pct": 4.2,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": 83.0
+ }
+]

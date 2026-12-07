@@ -1,0 +1,6 @@
+category_key,category,tested_status,note,register_source,firms_on_register,own_domain,no_domain,group_domain_only,not_operating,in_scope,websites_tested,responded,didnt_respond,post_quantum,post_quantum_pct,no_tls13,no_tls13_pct,dnssec_domains,dnssec_signed,dnssec_signed_pct,low_coverage,share_shown
+finance,Upper Layer NBFCs and housing finance companies,tested,,RBI list of Upper Layer NBFCs 2026-27 (6 Aug 2026); NHB list of housing finance companies (as on 31 Mar 2026),107,80,22,5,,107,80,78,2,36,46.2,11,14.1,80,9,11.2,false,true
+insurance,Insurers and reinsurers,tested,,"IRDAI lists of life, general and health insurers and reinsurers (6 Dec 2026)",76,63,5,8,,76,61,58,3,45,77.6,5,8.6,61,12,19.7,false,true
+payments,Payment system operators and aggregators,not_tested,RBI’s lists could not be read (access blocked),,,,,,,,,,,,,,,,,,,
+securities,"Market infrastructure: exchanges, clearing corporations, depositories",tested,,"SEBI lists of stock exchanges (dated 17 Jan 2020), clearing corporations and depositories (undated)",15,15,,,,15,15,13,2,7,,2,,15,9,,false,false
+telecom,Telecom operators: mobile and incumbent,tested,,"TRAI press release 166/2026, subscriber data for October (1 Dec 2026)",6,5,,,1,5,5,5,0,1,,1,,5,1,,false,false

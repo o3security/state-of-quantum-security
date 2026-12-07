@@ -1,0 +1,121 @@
+[
+ {
+  "provider": "Amazon.com (global edge and services)",
+  "https_servers": 922739,
+  "post_quantum_pct": 97.5,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Akamai",
+  "https_servers": 192222,
+  "post_quantum_pct": 84.9,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Fastly",
+  "https_servers": 3620,
+  "post_quantum_pct": 75.2,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Google",
+  "https_servers": 36537,
+  "post_quantum_pct": 68.5,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Reliance Jio",
+  "https_servers": 19179,
+  "post_quantum_pct": 43.6,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "OVHcloud India",
+  "https_servers": 3138,
+  "post_quantum_pct": 27.8,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Linode (Akamai cloud)",
+  "https_servers": 7713,
+  "post_quantum_pct": 26.1,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Oracle",
+  "https_servers": 25278,
+  "post_quantum_pct": 22.4,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "AWS India (Amazon Data Services India)",
+  "https_servers": 267242,
+  "post_quantum_pct": 22.0,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "ACT Fibernet",
+  "https_servers": 3708,
+  "post_quantum_pct": 17.1,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Bharti Airtel",
+  "https_servers": 26543,
+  "post_quantum_pct": 16.5,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Hathway",
+  "https_servers": 4815,
+  "post_quantum_pct": 11.7,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Microsoft",
+  "https_servers": 60854,
+  "post_quantum_pct": 11.6,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Tata Communications and Tata Tele",
+  "https_servers": 14954,
+  "post_quantum_pct": 11.0,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "E2E Networks",
+  "https_servers": 4068,
+  "post_quantum_pct": 9.1,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "DigitalOcean",
+  "https_servers": 44470,
+  "post_quantum_pct": 8.8,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "BSNL",
+  "https_servers": 17072,
+  "post_quantum_pct": 7.8,
+  "global_provider": "false",
+  "charted": "true"
+ }
+]

@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "city",
+  "location": "Mumbai",
+  "https_servers": 1337246,
+  "post_quantum_pct": 72.1
+ },
+ {
+  "kind": "city",
+  "location": "Delhi",
+  "https_servers": 72667,
+  "post_quantum_pct": 58.4
+ },
+ {
+  "kind": "city",
+  "location": "Chennai",
+  "https_servers": 66757,
+  "post_quantum_pct": 55.2
+ },
+ {
+  "kind": "city",
+  "location": "Hyderabad",
+  "https_servers": 64150,
+  "post_quantum_pct": 61.6
+ },
+ {
+  "kind": "city",
+  "location": "Pune",
+  "https_servers": 59244,
+  "post_quantum_pct": 19.8
+ },
+ {
+  "kind": "city",
+  "location": "Kolkata",
+  "https_servers": 48441,
+  "post_quantum_pct": 75.5
+ },
+ {
+  "kind": "city",
+  "location": "Doddaballapura",
+  "https_servers": 46618,
+  "post_quantum_pct": 9.5
+ },
+ {
+  "kind": "city",
+  "location": "New Delhi",
+  "https_servers": 44439,
+  "post_quantum_pct": 74.5
+ }
+]

@@ -1,0 +1,6 @@
+category_key,category,tested_status,note,register_source,firms_on_register,own_domain,no_domain,group_domain_only,already_tested_as_bank,in_scope,websites_tested,responded,didnt_respond,post_quantum,post_quantum_pct,no_tls13,no_tls13_pct,dnssec_domains,dnssec_signed,dnssec_signed_pct,low_coverage,share_shown
+finance,Non-bank finance,not_tested,Not tested: the National Bank of Belgium publishes no separate list of non-bank lenders.,,,,,,,,,,,,,,,,,,,
+insurance,Insurers,tested,,"National Bank of Belgium list, 3 December 2026",78,40,26,9,3,78,36,35,1,16,45.7,8,22.9,36,13,36.1,false,true
+payments,Payment and e-money institutions,tested,,"National Bank of Belgium list, 4 December 2026",34,16,7,11,,34,16,16,0,10,,1,,16,3,,false,false
+securities,Securities firms and markets,tested,,"National Bank of Belgium list, 28 October 2026 and 10 November 2026; FSMA list of Belgian market operators, no list date, read 8 December 2026",11,4,2,3,2,11,4,4,0,2,,0,,4,1,,false,false
+telecom,Mobile network operators,tested,,"BIPT list of mobile operators, 6 November 2026",4,4,,,,4,4,4,0,2,,1,,4,0,,false,false

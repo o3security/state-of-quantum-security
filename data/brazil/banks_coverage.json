@@ -1,0 +1,19 @@
+[
+ {
+  "scope": "Brazil",
+  "register": 148,
+  "register_name": "Banco Central do Brasil register",
+  "own_domain_tested": 107,
+  "own_domains": 107,
+  "group_domain_only": 40,
+  "no_domain": 1,
+  "responded": 93,
+  "post_quantum": 70,
+  "post_quantum_pct": 75.3,
+  "no_tls13": 7,
+  "no_tls13_pct": 7.5,
+  "dnssec_domains": 104,
+  "dnssec_signed": 18,
+  "dnssec_signed_pct": 17.3
+ }
+]

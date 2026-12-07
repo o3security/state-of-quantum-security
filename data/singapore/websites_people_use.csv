@@ -1,0 +1,2 @@
+scope,chrome_ux_report_month,tested,responded,didnt_respond,timed_out,post_quantum,post_quantum_pct,classical_pct,no_tls13_pct,post_quantum_only_capable
+Singapore,October 2026,171551,164143,7408,4738,119191,72.6,19.1,8.3,38

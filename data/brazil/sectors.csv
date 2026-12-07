@@ -1,0 +1,6 @@
+sector_key,sector,view,tested,responded,didnt_respond,post_quantum,classical,no_tls13,post_quantum_pct,classical_pct,no_tls13_pct
+gov,Government,per_domain,10719,7467,3252,2639,3977,851,35.3,53.3,11.4
+gov,Government,every_hostname,35672,23222,12450,8028,11392,3802,34.6,49.1,16.4
+bank,Banks,per_bank,107,93,14,70,16,7,75.3,17.2,7.5
+edu,Education,per_domain,1361,1142,219,622,397,123,54.5,34.8,10.8
+edu,Education,every_hostname,72443,40204,32239,16943,16224,7037,42.1,40.4,17.5

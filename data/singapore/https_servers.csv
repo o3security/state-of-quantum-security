@@ -1,0 +1,5 @@
+group,label,servers,post_quantum,post_quantum_pct,world_post_quantum_pct
+all,All HTTPS servers,1154504,334947,29.0,38.7
+cdn_edges,"CDN edges (CloudFront, Akamai, Cloudflare)",82880,77027,92.9,
+self_managed,"nginx, Apache httpd and IIS servers",395179,49619,12.6,18.9
+kubernetes_api,Kubernetes API servers,13994,,95.6,

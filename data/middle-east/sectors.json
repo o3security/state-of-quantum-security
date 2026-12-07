@@ -1,0 +1,35 @@
+[
+ {
+  "sector_key": "gov",
+  "sector": "Government hostnames",
+  "view": "every_hostname",
+  "tested": 27364,
+  "responded": 9401,
+  "didnt_respond": 17963,
+  "timed_out": 5581,
+  "post_quantum": 3486,
+  "post_quantum_pct": 37.1
+ },
+ {
+  "sector_key": "bank",
+  "sector": "Bank websites",
+  "view": "per_bank",
+  "tested": 199,
+  "responded": 188,
+  "didnt_respond": 11,
+  "timed_out": 2,
+  "post_quantum": 94,
+  "post_quantum_pct": 50.0
+ },
+ {
+  "sector_key": "edu",
+  "sector": "University and education hostnames",
+  "view": "every_hostname",
+  "tested": 36395,
+  "responded": 21651,
+  "didnt_respond": 14744,
+  "timed_out": 2765,
+  "post_quantum": 8844,
+  "post_quantum_pct": 40.8
+ }
+]

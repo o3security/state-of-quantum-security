@@ -1,0 +1,74 @@
+[
+ {
+  "asset_key": "crux",
+  "asset": "Websites people in the region use",
+  "responded": 384238,
+  "post_quantum": 290086,
+  "post_quantum_pct": 75.5,
+  "basis": "Our scan of each country’s Chrome UX Report list"
+ },
+ {
+  "asset_key": "https",
+  "asset": "HTTPS servers hosted in the region",
+  "responded": 455738,
+  "post_quantum": 129168,
+  "post_quantum_pct": 28.3,
+  "basis": "Shodan, by IP without a hostname"
+ },
+ {
+  "asset_key": "cdn",
+  "asset": "…CDN edges (CloudFront, Akamai, Cloudflare)",
+  "responded": 62054,
+  "post_quantum": 57571,
+  "post_quantum_pct": 92.8,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "self",
+  "asset": "…nginx, Apache and IIS servers",
+  "responded": 81297,
+  "post_quantum": 15262,
+  "post_quantum_pct": 18.8,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "gov",
+  "asset": "Government hostnames",
+  "responded": 9401,
+  "post_quantum": 3486,
+  "post_quantum_pct": 37.1,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "bank",
+  "asset": "Bank websites (one per bank)",
+  "responded": 188,
+  "post_quantum": 94,
+  "post_quantum_pct": 50.0,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "edu",
+  "asset": "University and education hostnames",
+  "responded": 21651,
+  "post_quantum": 8844,
+  "post_quantum_pct": 40.8,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "ssh",
+  "asset": "SSH servers",
+  "responded": 305793,
+  "post_quantum": 143474,
+  "post_quantum_pct": 46.9,
+  "basis": "Shodan, key-exchange list each server offers"
+ },
+ {
+  "asset_key": "ike",
+  "asset": "VPN gateways (IKE) on sector hostnames",
+  "responded": 203,
+  "post_quantum": 0,
+  "post_quantum_pct": 0.0,
+  "basis": "Our IKE test, by hostname; 561 more rejected both offers"
+ }
+]

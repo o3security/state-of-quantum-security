@@ -1,0 +1,42 @@
+{
+  "title": "The State of Quantum Security 2026",
+  "description": "<p>Country and regional editions of O3 Security's 2026 study of how ready the internet is for post-quantum cryptography: Brazil, Belgium, Australia, Singapore, India and ten countries of the Middle East, with the global report.</p><p>The data covers the websites people in each country use most, the main websites of government bodies, banks, universities and licensed financial firms, SSH servers, VPN gateways (IKE), DNSSEC, certificates, hosting providers and weak protocols, alongside Shodan scan data for every server hosted in the country, and the post-quantum regulation each country has issued. All figures are aggregates and match the live edition pages; no organisation tested is named.</p>",
+  "upload_type": "dataset",
+  "version": "2026.12",
+  "publication_date": "2026-12-08",
+  "creators": [
+    {
+      "name": "O3 Security"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "language": "eng",
+  "keywords": [
+    "post-quantum cryptography",
+    "PQC",
+    "quantum readiness",
+    "TLS",
+    "ML-KEM",
+    "SSH",
+    "IKE",
+    "DNSSEC",
+    "cryptographic inventory",
+    "CBOM",
+    "regulation",
+    "Brazil",
+    "Belgium",
+    "Australia",
+    "Singapore",
+    "India",
+    "Middle East"
+  ],
+  "related_identifiers": [
+    {"identifier": "https://o3.security/quantum-exposure-index/brazil", "relation": "isSupplementTo", "resource_type": "publication-report"},
+    {"identifier": "https://o3.security/quantum-exposure-index/belgium", "relation": "isSupplementTo", "resource_type": "publication-report"},
+    {"identifier": "https://o3.security/quantum-exposure-index/australia", "relation": "isSupplementTo", "resource_type": "publication-report"},
+    {"identifier": "https://o3.security/quantum-exposure-index/singapore", "relation": "isSupplementTo", "resource_type": "publication-report"},
+    {"identifier": "https://o3.security/quantum-exposure-index/india", "relation": "isSupplementTo", "resource_type": "publication-report"},
+    {"identifier": "https://o3.security/quantum-exposure-index/middle-east", "relation": "isSupplementTo", "resource_type": "publication-report"}
+  ]
+}

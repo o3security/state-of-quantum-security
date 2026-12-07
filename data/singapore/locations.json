@@ -1,0 +1,50 @@
+[
+ {
+  "kind": "cloud",
+  "location": "Google Cloud",
+  "https_servers": 37221,
+  "post_quantum_pct": 61.2
+ },
+ {
+  "kind": "cloud",
+  "location": "Oracle Cloud",
+  "https_servers": 11842,
+  "post_quantum_pct": 35.0
+ },
+ {
+  "kind": "cloud",
+  "location": "Vultr",
+  "https_servers": 22978,
+  "post_quantum_pct": 29.8
+ },
+ {
+  "kind": "cloud",
+  "location": "AWS",
+  "https_servers": 369647,
+  "post_quantum_pct": 25.8
+ },
+ {
+  "kind": "cloud",
+  "location": "Linode",
+  "https_servers": 16303,
+  "post_quantum_pct": 21.0
+ },
+ {
+  "kind": "cloud",
+  "location": "Alibaba Cloud",
+  "https_servers": 100194,
+  "post_quantum_pct": 15.9
+ },
+ {
+  "kind": "cloud",
+  "location": "Microsoft Azure",
+  "https_servers": 56263,
+  "post_quantum_pct": 13.8
+ },
+ {
+  "kind": "cloud",
+  "location": "DigitalOcean",
+  "https_servers": 113050,
+  "post_quantum_pct": 11.4
+ }
+]

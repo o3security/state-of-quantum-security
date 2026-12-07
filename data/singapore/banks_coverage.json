@@ -1,0 +1,16 @@
+[
+ {
+  "scope": "Singapore",
+  "register": 154,
+  "register_name": "MAS’s register of licensed banks",
+  "own_domain_tested": 17,
+  "own_domains": 17,
+  "group_domain_only": 132,
+  "no_domain": 3,
+  "responded": 17,
+  "post_quantum": 11,
+  "no_tls13": 3,
+  "dnssec_domains": 17,
+  "dnssec_signed": 6
+ }
+]

@@ -1,0 +1,12 @@
+provider,https_servers,post_quantum_pct,global_provider,charted
+Amazon (other networks),3632,99.9,true,true
+Akamai,11932,85.3,true,true
+Google,96976,77.2,true,true
+VOO,1935,22.7,false,true
+ADSL-GO-PLUS,3080,21.3,false,true
+Telenet,10564,16.8,false,true
+Orange Belgium,1198,16.2,false,true
+Dstny,1294,13.3,false,true
+Proximus,11296,7.5,false,true
+Combell,19069,3.9,false,true
+EDPNET,11463,2.9,false,true

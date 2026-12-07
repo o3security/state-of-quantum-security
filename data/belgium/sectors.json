@@ -1,0 +1,72 @@
+[
+ {
+  "sector_key": "gov",
+  "sector": "Government",
+  "view": "per_domain",
+  "tested": 117,
+  "responded": 105,
+  "didnt_respond": 12,
+  "post_quantum": 28,
+  "classical": 62,
+  "no_tls13": 15,
+  "post_quantum_pct": 26.7,
+  "classical_pct": 59.0,
+  "no_tls13_pct": 14.3
+ },
+ {
+  "sector_key": "gov",
+  "sector": "Government",
+  "view": "every_hostname",
+  "tested": 16305,
+  "responded": 6298,
+  "didnt_respond": 10007,
+  "post_quantum": 1815,
+  "classical": 3377,
+  "no_tls13": 1106,
+  "post_quantum_pct": 28.8,
+  "classical_pct": 53.6,
+  "no_tls13_pct": 17.6
+ },
+ {
+  "sector_key": "bank",
+  "sector": "Banks",
+  "view": "per_bank",
+  "tested": 29,
+  "responded": 28,
+  "didnt_respond": 1,
+  "post_quantum": 20,
+  "classical": 5,
+  "no_tls13": 3,
+  "post_quantum_pct": null,
+  "classical_pct": null,
+  "no_tls13_pct": null
+ },
+ {
+  "sector_key": "edu",
+  "sector": "Education",
+  "view": "per_domain",
+  "tested": 69,
+  "responded": 64,
+  "didnt_respond": 5,
+  "post_quantum": 20,
+  "classical": 35,
+  "no_tls13": 9,
+  "post_quantum_pct": 31.2,
+  "classical_pct": 54.7,
+  "no_tls13_pct": 14.1
+ },
+ {
+  "sector_key": "edu",
+  "sector": "Education",
+  "view": "every_hostname",
+  "tested": 26454,
+  "responded": 5537,
+  "didnt_respond": 20917,
+  "post_quantum": 1645,
+  "classical": 3276,
+  "no_tls13": 616,
+  "post_quantum_pct": 29.7,
+  "classical_pct": 59.2,
+  "no_tls13_pct": 11.1
+ }
+]

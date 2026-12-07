@@ -1,0 +1,15 @@
+[
+ {
+  "scope": "Singapore",
+  "chrome_ux_report_month": "October 2026",
+  "tested": 171551,
+  "responded": 164143,
+  "didnt_respond": 7408,
+  "timed_out": 4738,
+  "post_quantum": 119191,
+  "post_quantum_pct": 72.6,
+  "classical_pct": 19.1,
+  "no_tls13_pct": 8.3,
+  "post_quantum_only_capable": 38
+ }
+]

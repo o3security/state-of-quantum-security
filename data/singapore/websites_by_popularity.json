@@ -1,0 +1,50 @@
+[
+ {
+  "band": "Top 1K",
+  "rank_from": 1,
+  "rank_to": 1000,
+  "responded": 969,
+  "post_quantum_pct": 79.8,
+  "no_tls13_pct": 6.0
+ },
+ {
+  "band": "5K",
+  "rank_from": 1001,
+  "rank_to": 5000,
+  "responded": 3822,
+  "post_quantum_pct": 76.5,
+  "no_tls13_pct": 7.7
+ },
+ {
+  "band": "10K",
+  "rank_from": 5001,
+  "rank_to": 10000,
+  "responded": 4776,
+  "post_quantum_pct": 74.9,
+  "no_tls13_pct": 8.6
+ },
+ {
+  "band": "50K",
+  "rank_from": 10001,
+  "rank_to": 50000,
+  "responded": 38321,
+  "post_quantum_pct": 73.5,
+  "no_tls13_pct": 8.2
+ },
+ {
+  "band": "100K",
+  "rank_from": 50001,
+  "rank_to": 100000,
+  "responded": 47939,
+  "post_quantum_pct": 72.6,
+  "no_tls13_pct": 8.1
+ },
+ {
+  "band": "500K",
+  "rank_from": 100001,
+  "rank_to": 500000,
+  "responded": 68316,
+  "post_quantum_pct": 71.6,
+  "no_tls13_pct": 8.5
+ }
+]

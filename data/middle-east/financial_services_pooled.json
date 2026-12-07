@@ -1,0 +1,68 @@
+[
+ {
+  "category_key": "finance",
+  "category": "Finance and exchange companies",
+  "countries": "sa ae kw om",
+  "tested": 130,
+  "responded": 118,
+  "post_quantum": 50,
+  "post_quantum_pct": 42.4,
+  "largest_country": "ae",
+  "largest_country_responded": 42
+ },
+ {
+  "category_key": "insurance",
+  "category": "Insurers",
+  "countries": "sa ae qa kw om",
+  "tested": 71,
+  "responded": 68,
+  "post_quantum": 34,
+  "post_quantum_pct": 50.0,
+  "largest_country": "ae",
+  "largest_country_responded": 23
+ },
+ {
+  "category_key": "payments",
+  "category": "Payment and e-money firms",
+  "countries": "sa kw jo iq",
+  "tested": 75,
+  "responded": 68,
+  "post_quantum": 40,
+  "post_quantum_pct": 58.8,
+  "largest_country": "sa",
+  "largest_country_responded": 24
+ },
+ {
+  "category_key": "securities",
+  "category": "Securities firms and markets",
+  "countries": "sa ae qa bh om",
+  "tested": 163,
+  "responded": 159,
+  "post_quantum": 93,
+  "post_quantum_pct": 58.5,
+  "largest_country": "sa",
+  "largest_country_responded": 109
+ },
+ {
+  "category_key": "telecom",
+  "category": "Telecom operators",
+  "countries": "sa ae qa kw bh om jo eg iq lb",
+  "tested": 23,
+  "responded": 22,
+  "post_quantum": 6,
+  "post_quantum_pct": null,
+  "largest_country": "bh",
+  "largest_country_responded": 3
+ },
+ {
+  "category_key": "all_financial",
+  "category": "All financial categories (registers covered well)",
+  "countries": "sa ae qa kw bh om jo iq",
+  "tested": 439,
+  "responded": 413,
+  "post_quantum": 217,
+  "post_quantum_pct": 52.5,
+  "largest_country": "sa",
+  "largest_country_responded": 176
+ }
+]

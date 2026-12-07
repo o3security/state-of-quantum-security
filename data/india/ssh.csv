@@ -1,0 +1,8 @@
+scope,servers,post_quantum,post_quantum_pct,mlkem,mlkem_pct,sha1_kex_pct,host_keys
+all_servers,300377,184436,61.4,32706,10.9,,296675
+Banks,1206,,48.8,,24.1,29.6,
+Government (.gov.in),347,,64.6,,15.6,25.4,
+Research,265,,37.0,,18.9,48.7,
+Universities,2510,,41.4,,17.6,44.1,
+Education,1799,,44.9,,22.8,38.4,
+Top 10K sites used in India,383,,52.7,,8.6,30.5,

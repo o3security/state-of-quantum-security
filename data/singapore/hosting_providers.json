@@ -1,0 +1,130 @@
+[
+ {
+  "provider": "Imperva (Incapsula)",
+  "https_servers": 70021,
+  "post_quantum_pct": 99.8,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Akamai",
+  "https_servers": 41928,
+  "post_quantum_pct": 84.7,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Amazon (other networks)",
+  "https_servers": 37657,
+  "post_quantum_pct": 70.4,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Google",
+  "https_servers": 39996,
+  "post_quantum_pct": 62.4,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Oracle",
+  "https_servers": 10737,
+  "post_quantum_pct": 35.0,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Vultr",
+  "https_servers": 22130,
+  "post_quantum_pct": 29.6,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "OVHcloud",
+  "https_servers": 23443,
+  "post_quantum_pct": 28.3,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Tencent Cloud",
+  "https_servers": 40844,
+  "post_quantum_pct": 22.2,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "AWS (cloud servers)",
+  "https_servers": 331277,
+  "post_quantum_pct": 20.6,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Linode (Akamai cloud)",
+  "https_servers": 15160,
+  "post_quantum_pct": 20.6,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Alibaba Cloud",
+  "https_servers": 101775,
+  "post_quantum_pct": 16.3,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "Microsoft",
+  "https_servers": 54048,
+  "post_quantum_pct": 13.6,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "DigitalOcean",
+  "https_servers": 112280,
+  "post_quantum_pct": 11.4,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "GoDaddy",
+  "https_servers": 18794,
+  "post_quantum_pct": 4.0,
+  "global_provider": "true",
+  "charted": "true",
+  "below_pct": null
+ },
+ {
+  "provider": "ACE",
+  "https_servers": 48965,
+  "post_quantum_pct": null,
+  "global_provider": null,
+  "charted": "false",
+  "below_pct": 0.5
+ },
+ {
+  "provider": "Vodien",
+  "https_servers": 4759,
+  "post_quantum_pct": null,
+  "global_provider": null,
+  "charted": "false",
+  "below_pct": 5.0
+ }
+]

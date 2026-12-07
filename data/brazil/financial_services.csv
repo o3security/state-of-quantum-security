@@ -1,0 +1,6 @@
+category_key,category,tested_status,note,register_source,firms_on_register,own_domain,no_domain,group_domain_only,domain_not_confirmed,already_tested_as_bank,in_scope,websites_tested,responded,didnt_respond,post_quantum,post_quantum_pct,no_tls13,no_tls13_pct,dnssec_domains,dnssec_signed,dnssec_signed_pct,low_coverage,share_shown
+finance,Non-bank finance,tested,,"Banco Central do Brasil, list of institutions in operation, 8 December 2026",1070,640,320,8,5,97,1070,565,455,110,223,49.0,27,5.9,535,141,26.4,false,true
+insurance,Insurers,not_tested,Not tested: the insurance regulator’s (SUSEP) register could not be read from outside Brazil.,,,,,,,,,,,,,,,,,,,,
+payments,Payment and e-money institutions,tested,,"Banco Central do Brasil, list of institutions in operation, 8 December 2026",193,134,46,5,5,3,193,132,126,6,103,81.7,8,6.3,129,19,14.7,false,true
+securities,Securities brokers,tested,,"Banco Central do Brasil, list of institutions in operation, 8 December 2026",158,98,19,15,4,22,158,94,84,10,59,70.2,8,9.5,94,16,17.0,false,true
+telecom,Telecom operators,not_tested,Not tested: the telecom regulator’s (Anatel) list of operators is behind a human-verification page.,,,,,,,,,,,,,,,,,,,,

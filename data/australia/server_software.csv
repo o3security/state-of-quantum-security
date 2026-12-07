@@ -1,0 +1,11 @@
+software,https_servers,post_quantum_pct,charted
+Amazon CloudFront,31246,99.7,true
+Kubernetes API,9264,98.6,true
+Akamai,115451,85.8,true
+OpenResty,5316,74.9,true
+LiteSpeed,2932,39.5,true
+nginx,116101,18.1,true
+AWS load balancer,104072,10.8,true
+Apache httpd,55021,9.4,true
+Microsoft IIS,21068,3.9,true
+Windows HTTP.sys,11048,0.1,true

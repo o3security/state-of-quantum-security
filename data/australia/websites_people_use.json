@@ -1,0 +1,15 @@
+[
+ {
+  "scope": "Australia",
+  "chrome_ux_report_month": "October 2026",
+  "tested": 453506,
+  "responded": 444131,
+  "didnt_respond": 9375,
+  "timed_out": 5765,
+  "post_quantum": 356715,
+  "post_quantum_pct": 80.3,
+  "classical_pct": 14.7,
+  "no_tls13_pct": 4.9,
+  "post_quantum_only_capable": 50
+ }
+]

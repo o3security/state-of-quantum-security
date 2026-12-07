@@ -1,0 +1,72 @@
+[
+ {
+  "sector": "Banks (.bank.in)",
+  "hostnames_tested": 15861,
+  "responded": 130,
+  "support_read": 19,
+  "support_unknown": 111,
+  "post_quantum": 0,
+  "classical_ikev2": 15,
+  "ikev1_only": 4
+ },
+ {
+  "sector": "Government (.gov.in)",
+  "hostnames_tested": 17190,
+  "responded": 53,
+  "support_read": 20,
+  "support_unknown": 33,
+  "post_quantum": 0,
+  "classical_ikev2": 5,
+  "ikev1_only": 15
+ },
+ {
+  "sector": "Government (.nic.in)",
+  "hostnames_tested": 5239,
+  "responded": 0,
+  "support_read": 0,
+  "support_unknown": 0,
+  "post_quantum": 0,
+  "classical_ikev2": 0,
+  "ikev1_only": 0
+ },
+ {
+  "sector": "Research (.res.in)",
+  "hostnames_tested": 1645,
+  "responded": 70,
+  "support_read": 11,
+  "support_unknown": 59,
+  "post_quantum": 0,
+  "classical_ikev2": 0,
+  "ikev1_only": 11
+ },
+ {
+  "sector": "Universities (.ac.in)",
+  "hostnames_tested": 14090,
+  "responded": 393,
+  "support_read": 57,
+  "support_unknown": 336,
+  "post_quantum": 0,
+  "classical_ikev2": 28,
+  "ikev1_only": 29
+ },
+ {
+  "sector": "Education (.edu.in)",
+  "hostnames_tested": 9030,
+  "responded": 88,
+  "support_read": 16,
+  "support_unknown": 72,
+  "post_quantum": 0,
+  "classical_ikev2": 9,
+  "ikev1_only": 7
+ },
+ {
+  "sector": "All sector hostnames",
+  "hostnames_tested": 63055,
+  "responded": 734,
+  "support_read": 123,
+  "support_unknown": 611,
+  "post_quantum": 0,
+  "classical_ikev2": 57,
+  "ikev1_only": 66
+ }
+]

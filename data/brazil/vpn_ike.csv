@@ -1,0 +1,5 @@
+sector,hostnames_tested,responded,support_read,support_unknown,post_quantum,classical_ikev2,ikev1_only
+Government,35672,450,193,257,0,82,111
+Education,72443,390,239,151,0,175,64
+Bank (no gateway responded),214,0,,,,,
+All sector hostnames,108329,840,432,408,0,257,175

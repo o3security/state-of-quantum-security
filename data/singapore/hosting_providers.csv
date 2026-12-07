@@ -1,0 +1,17 @@
+provider,https_servers,post_quantum_pct,global_provider,charted,below_pct
+Imperva (Incapsula),70021,99.8,true,true,
+Akamai,41928,84.7,true,true,
+Amazon (other networks),37657,70.4,true,true,
+Google,39996,62.4,true,true,
+Oracle,10737,35.0,true,true,
+Vultr,22130,29.6,true,true,
+OVHcloud,23443,28.3,true,true,
+Tencent Cloud,40844,22.2,true,true,
+AWS (cloud servers),331277,20.6,true,true,
+Linode (Akamai cloud),15160,20.6,true,true,
+Alibaba Cloud,101775,16.3,true,true,
+Microsoft,54048,13.6,true,true,
+DigitalOcean,112280,11.4,true,true,
+GoDaddy,18794,4.0,true,true,
+ACE,48965,,,false,0.5
+Vodien,4759,,,false,5.0

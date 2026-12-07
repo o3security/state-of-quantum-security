@@ -1,0 +1,16 @@
+provider,https_servers,post_quantum_pct,global_provider,charted,below_pct
+Akamai,111439,84.9,true,true,
+Google,21303,66.1,true,true,
+Amazon (other networks),87532,49.7,true,true,
+Linode (Akamai cloud),6707,42.3,true,true,
+OVHcloud,5790,30.9,true,true,
+Oracle,9623,28.9,true,true,
+AWS (cloud servers),282702,21.3,true,true,
+Aussie Broadband,12105,20.8,false,true,
+Vultr,16190,16.9,true,true,
+TPG,18032,16.7,false,true,
+Microsoft,79212,13.6,true,true,
+DigitalOcean,19450,13.0,true,true,
+Optus,7463,12.2,false,true,
+Telstra,36893,5.2,false,true,
+Cisco Webex,4851,,,false,4.3

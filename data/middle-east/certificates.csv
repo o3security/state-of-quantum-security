@@ -1,0 +1,4 @@
+asset,count,algorithms,post_quantum
+Certificates on HTTPS servers,455738,RSA or elliptic-curve keys,0
+SSH host keys,305793,"RSA, ECDSA, Ed25519 or DSA",0
+DNSSEC-signed sector domains,280,RSA or ECDSA signatures,0

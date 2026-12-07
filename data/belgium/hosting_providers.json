@@ -1,0 +1,79 @@
+[
+ {
+  "provider": "Amazon (other networks)",
+  "https_servers": 3632,
+  "post_quantum_pct": 99.9,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Akamai",
+  "https_servers": 11932,
+  "post_quantum_pct": 85.3,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "Google",
+  "https_servers": 96976,
+  "post_quantum_pct": 77.2,
+  "global_provider": "true",
+  "charted": "true"
+ },
+ {
+  "provider": "VOO",
+  "https_servers": 1935,
+  "post_quantum_pct": 22.7,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "ADSL-GO-PLUS",
+  "https_servers": 3080,
+  "post_quantum_pct": 21.3,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Telenet",
+  "https_servers": 10564,
+  "post_quantum_pct": 16.8,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Orange Belgium",
+  "https_servers": 1198,
+  "post_quantum_pct": 16.2,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Dstny",
+  "https_servers": 1294,
+  "post_quantum_pct": 13.3,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Proximus",
+  "https_servers": 11296,
+  "post_quantum_pct": 7.5,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "Combell",
+  "https_servers": 19069,
+  "post_quantum_pct": 3.9,
+  "global_provider": "false",
+  "charted": "true"
+ },
+ {
+  "provider": "EDPNET",
+  "https_servers": 11463,
+  "post_quantum_pct": 2.9,
+  "global_provider": "false",
+  "charted": "true"
+ }
+]

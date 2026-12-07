@@ -1,0 +1,16 @@
+[
+ {
+  "scope": "Belgium",
+  "register": 75,
+  "register_name": "National Bank of Belgium’s list of credit institutions",
+  "own_domain_tested": 29,
+  "own_domains": 29,
+  "group_domain_only": 39,
+  "no_domain": 5,
+  "responded": 28,
+  "post_quantum": 20,
+  "no_tls13": 3,
+  "dnssec_domains": 29,
+  "dnssec_signed": 9
+ }
+]

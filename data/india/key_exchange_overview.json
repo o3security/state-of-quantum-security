@@ -1,0 +1,66 @@
+[
+ {
+  "asset_key": "crux",
+  "asset": "Websites India uses",
+  "responded": 931303,
+  "post_quantum": 663795,
+  "post_quantum_pct": 71.3,
+  "basis": "Our scan of the Chrome UX Report list for India"
+ },
+ {
+  "asset_key": "https",
+  "asset": "HTTPS servers hosted in India",
+  "responded": 1987607,
+  "post_quantum": 1249687,
+  "post_quantum_pct": 62.9,
+  "basis": "Shodan, by IP without a hostname"
+ },
+ {
+  "asset_key": "cdn",
+  "asset": "…CDN edges (CloudFront, Akamai)",
+  "responded": 501872,
+  "post_quantum": 473286,
+  "post_quantum_pct": 94.3,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "self",
+  "asset": "…nginx, Apache and IIS servers",
+  "responded": 358083,
+  "post_quantum": 83161,
+  "post_quantum_pct": 23.2,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "bank",
+  "asset": "Bank hostnames (.bank.in)",
+  "responded": 6497,
+  "post_quantum": 2400,
+  "post_quantum_pct": 36.9,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "gov",
+  "asset": "Government hostnames (.gov.in)",
+  "responded": 14401,
+  "post_quantum": 1211,
+  "post_quantum_pct": 8.4,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "ssh",
+  "asset": "SSH servers",
+  "responded": 300377,
+  "post_quantum": 184436,
+  "post_quantum_pct": 61.4,
+  "basis": "Shodan, key-exchange list each server offers"
+ },
+ {
+  "asset_key": "ike",
+  "asset": "VPN gateways (IKE) on sector hostnames",
+  "responded": 123,
+  "post_quantum": 0,
+  "post_quantum_pct": 0.0,
+  "basis": "Our IKE test, by hostname; 611 more rejected both offers"
+ }
+]

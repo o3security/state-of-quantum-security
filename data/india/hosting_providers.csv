@@ -1,0 +1,18 @@
+provider,https_servers,post_quantum_pct,global_provider,charted
+Amazon.com (global edge and services),922739,97.5,true,true
+Akamai,192222,84.9,true,true
+Fastly,3620,75.2,true,true
+Google,36537,68.5,true,true
+Reliance Jio,19179,43.6,false,true
+OVHcloud India,3138,27.8,true,true
+Linode (Akamai cloud),7713,26.1,true,true
+Oracle,25278,22.4,true,true
+AWS India (Amazon Data Services India),267242,22.0,true,true
+ACT Fibernet,3708,17.1,false,true
+Bharti Airtel,26543,16.5,false,true
+Hathway,4815,11.7,false,true
+Microsoft,60854,11.6,true,true
+Tata Communications and Tata Tele,14954,11.0,false,true
+E2E Networks,4068,9.1,false,true
+DigitalOcean,44470,8.8,true,true
+BSNL,17072,7.8,false,true

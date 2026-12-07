@@ -1,0 +1,12 @@
+[
+ {
+  "scope": "India",
+  "register_name": ".bank.in namespace",
+  "responded": 6497,
+  "post_quantum_pct": 36.9,
+  "hostnames": 15861,
+  "domains_reached": 1262,
+  "hostnames_per_domain": 5,
+  "max_hostnames_per_domain": 334
+ }
+]

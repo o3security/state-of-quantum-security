@@ -1,0 +1,4 @@
+asset,count,algorithms,post_quantum
+Certificates on HTTPS servers,1154504,RSA or elliptic-curve keys,0
+SSH host keys presented to Shodan,615977,"RSA, ECDSA, Ed25519 or DSA",0
+DNSSEC-signed sector domains,578,RSA or ECDSA signatures,0

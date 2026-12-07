@@ -1,0 +1,27 @@
+metric,value,description
+edition,India,Edition name.
+page_url,https://o3.security/quantum-exposure-index/india,Live page these files match.
+shodan_date,2026-12-06,Date of the Shodan scan data.
+scan_period,6 to 7 December 2026,When our own scans ran.
+tls_services,2443996,TLS services of every kind Shodan places in the country or region.
+https_servers,1987607,HTTPS servers Shodan places in the country or region.
+world_rank_by_https_servers,4,Rank by number of HTTPS servers among the 236 countries in Shodan's index.
+world_as_of,2026-12-05,Date of the world comparison figures.
+world_ssh_post_quantum_pct,65.2,"SSH servers offering post-quantum key exchange, worldwide."
+world_ssh_mlkem_pct,17.5,"SSH servers offering ML-KEM, worldwide."
+tls10,381507,TLS services still accepting TLS 1.0.
+tls10_pct,15.6,Share of TLS services still accepting TLS 1.0.
+world_tls10_pct,12.2,"Share of TLS services accepting TLS 1.0, worldwide."
+sector_hostnames_tested,63055,"Government, bank and education hostnames we tested."
+sector_hostnames_responded,42242,"Of those, how many responded."
+hosts_retested,14624,Hosts that refused or timed out and were re-tested slowly through public resolvers.
+providers_min_servers,3000,"Smallest provider charted, in HTTPS servers."
+domestic_providers_post_quantum_pct,19.1,"Post-quantum share on the domestic telecom and hosting networks charted, together."
+ike_modp1024,27,"Classical IKEv2 gateways that chose MODP-1024, a 1024-bit Diffie-Hellman group weak even against classical computers."
+ike_top_site_hostnames_left_out,8481,India only: top-site hostnames also tested but left out of the IKE table.
+gov_in_from_chrome_list_pct,89.7,Share of .gov.in names that came from the Chrome UX Report list.
+gov_in_cert_log_only,1774,.gov.in names found only in certificate logs and passive DNS.
+gov_in_chrome_list_only_responded,13971,.gov.in hosts on the Chrome UX Report list alone that responded.
+gov_in_chrome_list_only_post_quantum_pct,7.5,Their post-quantum share.
+financial_websites_tested,161,Financial-services and telecom websites tested.
+financial_websites_responded,154,"Of those, how many responded."

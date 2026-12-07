@@ -1,0 +1,74 @@
+[
+ {
+  "asset_key": "crux",
+  "asset": "Websites people in Belgium use",
+  "responded": 281638,
+  "post_quantum": 176708,
+  "post_quantum_pct": 62.7,
+  "basis": "Our scan of the Chrome UX Report list for Belgium"
+ },
+ {
+  "asset_key": "https",
+  "asset": "HTTPS servers hosted in Belgium",
+  "responded": 216569,
+  "post_quantum": 101888,
+  "post_quantum_pct": 47.0,
+  "basis": "Shodan, by IP without a hostname"
+ },
+ {
+  "asset_key": "cdn",
+  "asset": "…CDN edges (CloudFront, Akamai)",
+  "responded": 16400,
+  "post_quantum": 14639,
+  "post_quantum_pct": 89.3,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "self",
+  "asset": "…nginx, Apache and IIS servers",
+  "responded": 55680,
+  "post_quantum": 6505,
+  "post_quantum_pct": 11.7,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "gov",
+  "asset": "Government websites (one per domain)",
+  "responded": 105,
+  "post_quantum": 28,
+  "post_quantum_pct": 26.7,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "bank",
+  "asset": "Bank websites (one per bank)",
+  "responded": 28,
+  "post_quantum": 20,
+  "post_quantum_pct": null,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "edu",
+  "asset": "Education websites (one per domain)",
+  "responded": 64,
+  "post_quantum": 20,
+  "post_quantum_pct": 31.2,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "ssh",
+  "asset": "SSH servers",
+  "responded": 85535,
+  "post_quantum": 61199,
+  "post_quantum_pct": 71.5,
+  "basis": "Shodan, key-exchange list each server offers"
+ },
+ {
+  "asset_key": "ike",
+  "asset": "Sector hostnames with a VPN gateway (IKE) we could read",
+  "responded": 80,
+  "post_quantum": 0,
+  "post_quantum_pct": 0.0,
+  "basis": "Our IKE probe"
+ }
+]

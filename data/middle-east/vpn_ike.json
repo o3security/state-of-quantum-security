@@ -1,0 +1,42 @@
+[
+ {
+  "sector": "Government",
+  "hostnames_tested": 27364,
+  "responded": 301,
+  "support_read": 68,
+  "support_unknown": 233,
+  "post_quantum": 0,
+  "classical_ikev2": 53,
+  "ikev1_only": 15
+ },
+ {
+  "sector": "Banks",
+  "hostnames_tested": 398,
+  "responded": 8,
+  "support_read": 0,
+  "support_unknown": 8,
+  "post_quantum": 0,
+  "classical_ikev2": 0,
+  "ikev1_only": 0
+ },
+ {
+  "sector": "Education",
+  "hostnames_tested": 36394,
+  "responded": 455,
+  "support_read": 135,
+  "support_unknown": 320,
+  "post_quantum": 0,
+  "classical_ikev2": 26,
+  "ikev1_only": 109
+ },
+ {
+  "sector": "All",
+  "hostnames_tested": 64156,
+  "responded": 764,
+  "support_read": 203,
+  "support_unknown": 561,
+  "post_quantum": 0,
+  "classical_ikev2": 79,
+  "ikev1_only": 124
+ }
+]

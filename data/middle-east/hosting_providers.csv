@@ -1,0 +1,9 @@
+provider,https_servers,post_quantum_pct,global_provider,charted
+Akamai,29183,83.8,true,true
+Google,14846,77.8,true,true
+Amazon (AWS and CloudFront),49290,66.4,true,true
+INFRA-AW (Etisalat-group hosting),45305,43.5,true,true
+Hetzner,24472,41.5,true,true
+Oracle,18304,19.5,true,true
+Microsoft,25311,11.0,true,true
+Alibaba Cloud,6706,9.8,true,true

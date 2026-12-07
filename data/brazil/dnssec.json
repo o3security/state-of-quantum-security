@@ -1,0 +1,26 @@
+[
+ {
+  "scope": "Government",
+  "domains": 9361,
+  "signed": 667,
+  "signed_pct": 7.1,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": 79.2
+ },
+ {
+  "scope": "Banks",
+  "domains": 104,
+  "signed": 18,
+  "signed_pct": 17.3,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": null
+ },
+ {
+  "scope": "Education",
+  "domains": 1288,
+  "signed": 113,
+  "signed_pct": 8.8,
+  "most_common_algorithm": "ECDSA P-256",
+  "most_common_algorithm_pct": 75.2
+ }
+]

@@ -1,0 +1,12 @@
+scope,chrome_ux_report_month,tested,responded,didnt_respond,timed_out,post_quantum,post_quantum_pct,classical_pct,no_tls13_pct,top_1k_post_quantum_pct,post_quantum_only_capable
+Saudi Arabia,October 2026,185271,176629,8642,,,78.8,,6.2,78.8,
+United Arab Emirates,October 2026,159448,152443,7005,,,75.9,,7.0,80.6,
+Qatar,October 2026,46035,43870,2165,,,78.7,,6.8,81.2,
+Kuwait,October 2026,35380,33860,1520,,,80.4,,6.0,84.0,
+Bahrain,October 2026,21222,20299,923,,,81.8,,5.6,85.2,
+Oman,October 2026,38972,36967,2005,,,78.3,,6.8,77.7,
+Jordan,October 2026,50279,47937,2342,,,79.8,,5.8,75.8,
+Egypt,October 2026,194420,186237,8183,,,78.1,,5.8,79.3,
+Iraq,October 2026,87492,83498,3994,,,79.8,,5.8,83.8,
+Lebanon,October 2026,33343,32283,1060,,,80.3,,5.9,82.5,
+the Middle East,October 2026,404086,384238,19848,12184,290086,75.5,17.9,6.6,,55

@@ -1,0 +1,74 @@
+[
+ {
+  "asset_key": "crux",
+  "asset": "Websites people in Brazil use",
+  "responded": 936706,
+  "post_quantum": 701381,
+  "post_quantum_pct": 74.9,
+  "basis": "Our scan of the Chrome UX Report list for Brazil"
+ },
+ {
+  "asset_key": "https",
+  "asset": "HTTPS servers hosted in Brazil",
+  "responded": 1416172,
+  "post_quantum": 813178,
+  "post_quantum_pct": 57.4,
+  "basis": "Shodan, by IP without a hostname"
+ },
+ {
+  "asset_key": "cdn",
+  "asset": "…CDN edges (CloudFront, Akamai, Cloudflare)",
+  "responded": 293985,
+  "post_quantum": 274724,
+  "post_quantum_pct": 93.4,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "self",
+  "asset": "…nginx, Apache and IIS servers",
+  "responded": 319197,
+  "post_quantum": 99789,
+  "post_quantum_pct": 31.3,
+  "basis": "Shodan, by server software"
+ },
+ {
+  "asset_key": "gov",
+  "asset": "Government websites (one per domain)",
+  "responded": 7467,
+  "post_quantum": 2639,
+  "post_quantum_pct": 35.3,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "bank",
+  "asset": "Bank websites (one per bank)",
+  "responded": 93,
+  "post_quantum": 70,
+  "post_quantum_pct": 75.3,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "edu",
+  "asset": "Education websites (one per domain)",
+  "responded": 1142,
+  "post_quantum": 622,
+  "post_quantum_pct": 54.5,
+  "basis": "Our scan"
+ },
+ {
+  "asset_key": "ssh",
+  "asset": "SSH servers",
+  "responded": 385962,
+  "post_quantum": 244043,
+  "post_quantum_pct": 63.2,
+  "basis": "Shodan, key-exchange list each server offers"
+ },
+ {
+  "asset_key": "ike",
+  "asset": "Sector hostnames with a VPN gateway (IKE) we could read",
+  "responded": 432,
+  "post_quantum": 0,
+  "post_quantum_pct": 0.0,
+  "basis": "Our IKE probe"
+ }
+]

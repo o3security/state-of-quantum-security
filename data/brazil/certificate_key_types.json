@@ -1,0 +1,52 @@
+[
+ {
+  "scope": "HTTPS servers (Shodan)",
+  "responded": 1416172,
+  "rsa_keys": 1195532,
+  "ec_keys": 220640,
+  "ecdsa_pct": null,
+  "rsa2048_pct": null,
+  "rsa3072_plus_pct": null,
+  "rsa1024_or_less_pct": null
+ },
+ {
+  "scope": "Websites people use (Chrome UX Report scan)",
+  "responded": 936706,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 55.6,
+  "rsa2048_pct": 39.9,
+  "rsa3072_plus_pct": 4.5,
+  "rsa1024_or_less_pct": null
+ },
+ {
+  "scope": "Government",
+  "responded": 7467,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 36.0,
+  "rsa2048_pct": 50.2,
+  "rsa3072_plus_pct": 13.8,
+  "rsa1024_or_less_pct": 0
+ },
+ {
+  "scope": "Banks",
+  "responded": 93,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 36.6,
+  "rsa2048_pct": 63.4,
+  "rsa3072_plus_pct": 0,
+  "rsa1024_or_less_pct": 0
+ },
+ {
+  "scope": "Education",
+  "responded": 1142,
+  "rsa_keys": null,
+  "ec_keys": null,
+  "ecdsa_pct": 47.4,
+  "rsa2048_pct": 48.1,
+  "rsa3072_plus_pct": 4.6,
+  "rsa1024_or_less_pct": 0
+ }
+]
