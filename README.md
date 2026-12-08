@@ -2,7 +2,7 @@
 
 Reports and data from O3 Security's 2026 study of how ready the internet is for post-quantum cryptography, country by country: Brazil, Belgium, Australia, Singapore, India and ten countries of the Middle East, plus the global report.
 
-We tested the websites people in each country use most, the main websites of government bodies, banks, universities and licensed financial firms, and their SSH servers, VPN gateways and DNS. We set that against Shodan's scan data for every server hosted in the country, and read what each country's regulators now require. One result holds in every edition: no certificate, SSH host key or DNSSEC signature we saw uses a post-quantum algorithm, and no VPN gateway that completed our IKE test chose post-quantum key exchange. Where post-quantum key exchange has arrived, on websites and SSH servers, it mostly came with a default that a CDN, a cloud provider or OpenSSH switched on. Authentication hasn't moved at all.
+We tested the websites people in each country use most, the main websites of government bodies, banks, universities and licensed financial firms, and their SSH servers, VPN gateways and DNS. We set that against Shodan's scan data for every server hosted in the country, and read what each country's regulators now require. One result holds in every edition: no certificate, SSH host key or DNSSEC signature we saw uses a post-quantum algorithm, and no VPN gateway that completed our IKE test chose post-quantum key exchange. Where post-quantum key exchange has arrived, on websites and SSH servers, it mostly came with a default that a CDN, a cloud provider or OpenSSH switched on.
 
 ## The editions
 
@@ -28,7 +28,7 @@ The PDFs are byte-for-byte the files you download from each edition's page, for 
 
 **Singapore.** Singapore's government websites are the furthest along of any sector in any edition we published: 89.1% of those that responded accept post-quantum key exchange, against 72.6% of the sites people in Singapore visit most. Many didn't respond to us from abroad, though (315 of 775). Every post-quantum instrument we confirmed is guidance or a consultation, but the dates are specific: CSA asks critical information infrastructure owners to plan by 31 March 2027 and migrate by the end of 2031, and MAS has proposed dates for the financial sector.
 
-**India.** Government is India's weak spot. Just 8.4% of .gov.in hostnames that responded accept post-quantum key exchange, and 2.2% on .nic.in, while 71.3% of the sites people in India visit most already do. Regulators have started with inventories: IRDAI makes insurers keep an up-to-date cryptographic inventory, and DST's roadmap asks critical infrastructure to finish migrating by the end of 2029.
+**India.** India's government sites are furthest behind. Just 8.4% of .gov.in hostnames that responded accept post-quantum key exchange, and 2.2% on .nic.in, while 71.3% of the sites people in India visit most already do. Regulators have started with inventories: IRDAI makes insurers keep an up-to-date cryptographic inventory, and DST's roadmap asks critical infrastructure to finish migrating by the end of 2029.
 
 **Middle East.** Across the ten countries, 37.1% of the government hostnames that responded accept post-quantum key exchange, from 72.2% in Bahrain (where only 22.1% responded) down to 16.5% in Egypt. Bank websites split exactly in half, 94 of 188. Saudi Arabia and Kuwait are the two countries with a binding post-quantum rule we could confirm, and SAMA wants inventory procedures in place by the end of 2026.
 
@@ -69,9 +69,9 @@ Corrections are welcome through https://o3.security/contact-us.
 
 Data, reports and documentation are released under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0). You may share and adapt them for any purpose, commercial included, as long as you credit O3 Security and link to the licence. `scripts/public_suffix_list.dat` is the ICANN section of the Mozilla Public Suffix List, under the Mozilla Public License 2.0.
 
-## Beyond the public surface
+## What these files don't cover
 
-These files show what anyone can see from the internet: the edge of each organisation, and usually the part a CDN already fixed for it. The systems that take longest to move sit behind it, in code, cloud accounts, load balancers, VPN gateways and HSMs.
+These files cover only what can be tested from the internet, and much of that is served by CDNs and cloud providers that set the defaults. Code, cloud accounts, internal load balancers, VPN gateways and HSMs can't be seen from outside, and those are the systems that usually take longest to change.
 
 O3 Security is a software supply chain security company, and post-quantum readiness is one of its main focus areas. We build the full inventory of where an organisation relies on quantum-vulnerable cryptography, a cryptographic bill of materials (CBOM), across its code, cloud and network. Already live at top banks and fintechs across India and the US.
 
