@@ -16,7 +16,7 @@ We tested the websites people in each country use most, the main websites of gov
 | Middle East | [page](https://o3.security/quantum-exposure-index/middle-east) | [English](reports/the-state-of-quantum-security-middle-east-2026.pdf), [العربية](reports/the-state-of-quantum-security-middle-east-2026-ar.pdf) | [data/middle-east](data/middle-east) | [regulation/middle-east.csv](regulation/middle-east.csv) |
 | Global | [Quantum Exposure Index](https://o3.security/quantum-exposure-index) | [English](reports/the-state-of-quantum-security-2026.pdf) | | |
 
-The PDFs are the same files served at `https://o3.security/reports/`.
+The PDFs are byte-for-byte the files you download from each edition's page, for example [the Brazil report](https://o3.security/reports/the-state-of-quantum-security-brazil-2026.pdf).
 
 ## Key findings
 
